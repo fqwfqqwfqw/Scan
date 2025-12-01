@@ -1,0 +1,54 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 Admin, 1, LIC=KRMW3-AZ28K-12ALE-5CNVE-VRY7B-FQXEK
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.36.0.0
+Toolchain Path:  D:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      CMSIS_AGDI.dll V1.33.0.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+E:\CCB\LPM-10RX\LPM-10RX\01-Code\BOOT_LPM-20SRX_V1.0.0_251124\projects\HandIronBoot.uvprojx
+Project File Date:  10/27/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'N32L40x'
+compiling FAT16.c...
+..\USB\src\FAT16.c(387): warning:  #550-D: variable "mHex"  was set but never used
+  static HEX_OBJ_t *mHex;
+..\USB\src\FAT16.c: 1 warning, 0 errors
+linking...
+Program Size: Code=16644 RO-data=2280 RW-data=560 ZI-data=7864  
+FromELF: creating hex file...
+After Build - User command #1: fromelf --bin --output=.\bin\HandIronBoot.bin .\Objects\HandIronBoot.axf
+".\Objects\HandIronBoot.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Nationstech
+                http://www.keil.com/pack/Nationstech.N32L40x_DFP.0.1.0.pack
+                Nationstech.N32L40x_DFP.0.1.0
+                Nationstech N32L40x Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:\Keil_v5\Nationstech\N32L40x_DFP\0.1.0\firmware\CMSIS\device
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

@@ -1,0 +1,2026 @@
+Component: ARM Compiler 5.06 update 7 (build 960) Tool: armlink [4d3601]
+
+==============================================================================
+
+Section Cross References
+
+    startup_n32l40x.o(RESET) refers to startup_n32l40x.o(STACK) for __initial_sp
+    startup_n32l40x.o(RESET) refers to startup_n32l40x.o(.text) for Reset_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.NMI_Handler) for NMI_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.HardFault_Handler) for HardFault_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.MemManage_Handler) for MemManage_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.BusFault_Handler) for BusFault_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.UsageFault_Handler) for UsageFault_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.SVC_Handler) for SVC_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.DebugMon_Handler) for DebugMon_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.SysTick_Handler) for SysTick_Handler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.USB_LP_IRQHandler) for USB_LP_IRQHandler
+    startup_n32l40x.o(RESET) refers to n32l40x_it.o(i.USBWakeUp_IRQHandler) for USBWakeUp_IRQHandler
+    startup_n32l40x.o(.text) refers to system_n32l40x.o(i.SystemInit) for SystemInit
+    startup_n32l40x.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    n32l40x_it.o(i.USBWakeUp_IRQHandler) refers to n32l40x_exti.o(i.EXTI_ClrITPendBit) for EXTI_ClrITPendBit
+    n32l40x_it.o(i.USB_LP_IRQHandler) refers to usb_istr.o(i.USB_Istr) for USB_Istr
+    system_n32l40x.o(i.SetSysClock) refers to system_n32l40x.o(i.ConfigMRVoltage1V) for ConfigMRVoltage1V
+    system_n32l40x.o(i.SetSysClock) refers to system_n32l40x.o(.data) for .data
+    system_n32l40x.o(i.SystemCoreClockUpdate) refers to system_n32l40x.o(.constdata) for .constdata
+    system_n32l40x.o(i.SystemCoreClockUpdate) refers to system_n32l40x.o(.data) for .data
+    system_n32l40x.o(i.SystemInit) refers to system_n32l40x.o(i.SetSysClock) for SetSysClock
+    misc.o(i.NVIC_Init) refers to main.o(i.assert_failed) for assert_failed
+    misc.o(i.NVIC_Init) refers to misc.o(.conststring) for .conststring
+    misc.o(i.NVIC_PriorityGroupConfig) refers to main.o(i.assert_failed) for assert_failed
+    misc.o(i.NVIC_SetVectorTable) refers to main.o(i.assert_failed) for assert_failed
+    misc.o(i.NVIC_SystemLPConfig) refers to main.o(i.assert_failed) for assert_failed
+    misc.o(i.SysTick_CLKSourceConfig) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_ClrITPendBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_ClrStatusFlag) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_GetITStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_GetStatusFlag) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_InitPeripheral) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_RTCTimeStampSel) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_exti.o(i.EXTI_TriggerSWInt) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ClearFlag) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ClockInit) refers to n32l40x_flash.o(i.FLASH_Unlock) for FLASH_Unlock
+    n32l40x_flash.o(i.FLASH_ConfigALLOptionByte) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ConfigALLOptionByte) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ConfigALLOptionByte) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ConfigALLOptionByte) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_ConfigUserOB) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ConfigUserOB) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ConfigUserOB) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionSTS) for FLASH_GetReadOutProtectionSTS
+    n32l40x_flash.o(i.FLASH_ConfigUserOB) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ConfigUserOB) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_ConfigUserOB2) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ConfigUserOB2) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ConfigUserOB2) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionSTS) for FLASH_GetReadOutProtectionSTS
+    n32l40x_flash.o(i.FLASH_ConfigUserOB2) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ConfigUserOB2) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_EnWriteProtection) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_EnWriteProtection) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_EnWriteProtection) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_EraseOB) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_EraseOB) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionSTS) for FLASH_GetReadOutProtectionSTS
+    n32l40x_flash.o(i.FLASH_EraseOB) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_EraseOB) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_EraseOnePage) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_EraseOnePage) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_EraseOnePage) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_FLASHSleepModeCmd) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_GetFlagSTS) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_INTConfig) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_LowVoltageModeCmd) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_MassErase) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_MassErase) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_PrefetchBufSet) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ProgramOBData) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ProgramOBData) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ProgramOBData) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ProgramOBData) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_ProgramWord) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ProgramWord) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ProgramWord) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL1) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL1) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL1) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL1) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL2_ENABLE) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionSTS) for FLASH_GetReadOutProtectionSTS
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL2_ENABLE) refers to n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS) for FLASH_GetReadOutProtectionL2STS
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL2_ENABLE) refers to n32l40x_flash.o(i.FLASH_ClearFlag) for FLASH_ClearFlag
+    n32l40x_flash.o(i.FLASH_ReadOutProtectionL2_ENABLE) refers to n32l40x_flash.o(i.FLASH_WaitForLastOpt) for FLASH_WaitForLastOpt
+    n32l40x_flash.o(i.FLASH_SetLatency) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_SetSMPSELStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_flash.o(i.FLASH_WaitForLastOpt) refers to n32l40x_flash.o(i.FLASH_GetSTS) for FLASH_GetSTS
+    n32l40x_flash.o(i.FLASH_iCacheCmd) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.AFIO_ConfigADCExternalTrigRemap) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.AFIO_ConfigSPINSSMode) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_AFIOInitDefault) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphReset) for RCC_EnableAPB2PeriphReset
+    n32l40x_gpio.o(i.GPIO_ConfigEXTILine) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ConfigEventOutput) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ConfigPinLock) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ConfigPinRemap) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_CtrlEventOutput) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_DeInit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_DeInit) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphReset) for RCC_EnableAPB2PeriphReset
+    n32l40x_gpio.o(i.GPIO_InitPeripheral) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ReadInputData) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ReadInputDataBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ReadOutputData) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ReadOutputDataBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_ResetBits) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_SetBits) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_SetBitsHigh16) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_Write) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_gpio.o(i.GPIO_WriteBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ClrIntPendingBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ClrSRAMParityErrorFlag) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigAdc1mClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigAdcHclk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigAdcPllClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigHclk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigHse) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigHsi) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigInt) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigLPTIMClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigLPTIMClk) refers to n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk) for RCC_EnableAPB1PeriphClk
+    n32l40x_rcc.o(i.RCC_ConfigLPUARTClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigLSXClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigLse) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigLse) refers to n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk) for RCC_EnableAPB1PeriphClk
+    n32l40x_rcc.o(i.RCC_ConfigLse) refers to n32l40x_rcc.o(i.LSE_XtalConfig) for LSE_XtalConfig
+    n32l40x_rcc.o(i.RCC_ConfigMco) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigMcoClkPre) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigMsi) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigPclk1) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigPclk2) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigPll) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigRngcClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigRtcClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigSRAMParityErrorInt) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigSRAMParityErrorRESET) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigSysclk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigTim18Clk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigTrng1mClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigUCDRClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigUSBXTALESSMode) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_ConfigUsbClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAHBPeriphClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAHBPeriphReset) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAPB1PeriphReset) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableAPB2PeriphReset) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableClockSecuritySystem) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableHsi) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableLSEClockSecuritySystem) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableLowPowerReset) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableLsi) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableMsi) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnablePll) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableRETPeriphClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableRETPeriphReset) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableRtcClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_EnableTrng1mClk) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_GetClocksFreqValue) refers to n32l40x_rcc.o(.constdata) for .constdata
+    n32l40x_rcc.o(i.RCC_GetFlagStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_GetIntStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_SetHsiCalibValue) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_rcc.o(i.RCC_WaitHseStable) refers to n32l40x_rcc.o(i.RCC_GetFlagStatus) for RCC_GetFlagStatus
+    n32l40x_rcc.o(i.RCC_WaitHsiStable) refers to n32l40x_rcc.o(i.RCC_GetFlagStatus) for RCC_GetFlagStatus
+    n32l40x_rcc.o(i.RCC_WaitMsiStable) refers to n32l40x_rcc.o(i.RCC_GetFlagStatus) for RCC_GetFlagStatus
+    n32l40x_spi.o(i.I2S_Enable) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.I2S_Init) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.I2S_Init) refers to n32l40x_rcc.o(i.RCC_GetClocksFreqValue) for RCC_GetClocksFreqValue
+    n32l40x_spi.o(i.SPI_ConfigBidirectionalMode) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_ConfigDataLen) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_Enable) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_EnableCalculateCrc) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_GetCRCDat) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_GetCRCPoly) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_ClrCRCErrFlag) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_ClrITPendingBit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_DeInit) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_DeInit) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphReset) for RCC_EnableAPB2PeriphReset
+    n32l40x_spi.o(i.SPI_I2S_EnableDma) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_EnableInt) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_GetIntStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_GetStatus) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_ReceiveData) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_I2S_TransmitData) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_Init) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_SSOutputEnable) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_SetNssLevel) refers to main.o(i.assert_failed) for assert_failed
+    n32l40x_spi.o(i.SPI_TransmitCrcNext) refers to main.o(i.assert_failed) for assert_failed
+    main.o(i.EventDispatch) refers to fat16.o(i.FATSetStatusFileName) for FATSetStatusFileName
+    main.o(i.EventDispatch) refers to delay.o(i.delayMs) for delayMs
+    main.o(i.EventDispatch) refers to main.o(i.BL_Init) for BL_Init
+    main.o(i.EventDispatch) refers to main.o(.data) for .data
+    main.o(i.USB_XtallessIni) refers to main.o(i.assert_failed) for assert_failed
+    main.o(i.gpioInit) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk) for RCC_EnableAPB2PeriphClk
+    main.o(i.gpioInit) refers to n32l40x_gpio.o(i.GPIO_InitPeripheral) for GPIO_InitPeripheral
+    main.o(i.gpioInit) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    main.o(i.gpioInit) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    main.o(i.main) refers to memseta.o(.text) for __aeabi_memclr4
+    main.o(i.main) refers to mass_mal.o(i.readFlashManyData) for readFlashManyData
+    main.o(i.main) refers to hw_config.o(i.Set_System) for Set_System
+    main.o(i.main) refers to main.o(i.USB_XtallessIni) for USB_XtallessIni
+    main.o(i.main) refers to n32l40x_flash.o(i.FLASH_ClockInit) for FLASH_ClockInit
+    main.o(i.main) refers to main.o(i.gpioInit) for gpioInit
+    main.o(i.main) refers to delay.o(i.delayInit) for delayInit
+    main.o(i.main) refers to n32l40x_gpio.o(i.GPIO_ReadInputDataBit) for GPIO_ReadInputDataBit
+    main.o(i.main) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    main.o(i.main) refers to mass_mal.o(i.Jump_To_App) for Jump_To_App
+    main.o(i.main) refers to hw_config.o(i.USB_Config) for USB_Config
+    main.o(i.main) refers to usb_init.o(i.USB_Init) for USB_Init
+    main.o(i.main) refers to delay.o(i.delayMs) for delayMs
+    main.o(i.main) refers to oled.o(i.oledDrawString) for oledDrawString
+    main.o(i.main) refers to oled.o(i.oledClear) for oledClear
+    main.o(i.main) refers to mass_mal.o(i.writeFlashData) for writeFlashData
+    main.o(i.main) refers to main.o(i.System_Reset) for System_Reset
+    main.o(i.main) refers to mass_mal.o(i.readFlashOneData) for readFlashOneData
+    main.o(i.main) refers to main.o(i.EventDispatch) for EventDispatch
+    main.o(i.main) refers to main.o(.constdata) for .constdata
+    main.o(i.main) refers to main.o(.data) for .data
+    main.o(i.main) refers to usb_pwr.o(.data) for bDeviceState
+    main.o(i.main) refers to oled.o(.bss) for screenArgument
+    main.o(i.main) refers to fat16.o(.data) for dataFlag
+    oled.o(i.Dis_Direction_Set) refers to oled.o(i.oledWriteCommand) for oledWriteCommand
+    oled.o(i.Dis_Direction_Set) refers to oled.o(i.oledWriteData) for oledWriteData
+    oled.o(i.Dis_Direction_Set) refers to oled.o(.data) for .data
+    oled.o(i.Dis_Direction_Set) refers to oled.o(.bss) for .bss
+    oled.o(i.SPI_WriteData) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.SPI_WriteData) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    oled.o(i.displayDecimalism) refers to oled.o(i.oledDrawString) for oledDrawString
+    oled.o(i.oledClear) refers to oled.o(i.setDisplayArea) for setDisplayArea
+    oled.o(i.oledClear) refers to oled.o(i.oledWriteData16Bit) for oledWriteData16Bit
+    oled.o(i.oledClear) refers to oled.o(.bss) for .bss
+    oled.o(i.oledDrawChar168) refers to oled.o(i.setDisplayArea) for setDisplayArea
+    oled.o(i.oledDrawChar168) refers to oled.o(i.oledWriteData16Bit) for oledWriteData16Bit
+    oled.o(i.oledDrawChar168) refers to oled.o(.bss) for .bss
+    oled.o(i.oledDrawChar168) refers to oled.o(.constdata) for .constdata
+    oled.o(i.oledDrawChinese1616) refers to oled.o(i.setDisplayArea) for setDisplayArea
+    oled.o(i.oledDrawChinese1616) refers to oled.o(i.oledWriteData16Bit) for oledWriteData16Bit
+    oled.o(i.oledDrawChinese1616) refers to oled.o(.bss) for .bss
+    oled.o(i.oledDrawChinese1616) refers to oled.o(.constdata) for .constdata
+    oled.o(i.oledDrawString) refers to oled.o(i.oledDrawChar168) for oledDrawChar168
+    oled.o(i.oledDrawString) refers to oled.o(i.oledDrawChinese1616) for oledDrawChinese1616
+    oled.o(i.oledDrawString) refers to oled.o(.bss) for .bss
+    oled.o(i.oledGpioInit) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk) for RCC_EnableAPB2PeriphClk
+    oled.o(i.oledGpioInit) refers to n32l40x_gpio.o(i.GPIO_InitPeripheral) for GPIO_InitPeripheral
+    oled.o(i.oledGpioInit) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledInit) refers to memcpya.o(.text) for __aeabi_memcpy4
+    oled.o(i.oledInit) refers to oled.o(i.oledReset) for oledReset
+    oled.o(i.oledInit) refers to oled.o(i.oledWriteCommand) for oledWriteCommand
+    oled.o(i.oledInit) refers to delay.o(i.delayMs) for delayMs
+    oled.o(i.oledInit) refers to oled.o(i.oledWriteData) for oledWriteData
+    oled.o(i.oledInit) refers to oled.o(i.Dis_Direction_Set) for Dis_Direction_Set
+    oled.o(i.oledInit) refers to oled.o(i.oledClear) for oledClear
+    oled.o(i.oledInit) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledInit) refers to oled.o(.constdata) for .constdata
+    oled.o(i.oledInit) refers to main.o(.data) for direction
+    oled.o(i.oledReset) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    oled.o(i.oledReset) refers to delay.o(i.delayMs) for delayMs
+    oled.o(i.oledReset) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledWriteCommand) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    oled.o(i.oledWriteCommand) refers to oled.o(i.SPI_WriteData) for SPI_WriteData
+    oled.o(i.oledWriteCommand) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledWriteData) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    oled.o(i.oledWriteData) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledWriteData) refers to oled.o(i.SPI_WriteData) for SPI_WriteData
+    oled.o(i.oledWriteData16Bit) refers to n32l40x_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    oled.o(i.oledWriteData16Bit) refers to n32l40x_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    oled.o(i.oledWriteData16Bit) refers to oled.o(i.SPI_WriteData) for SPI_WriteData
+    oled.o(i.setDisplayArea) refers to oled.o(i.oledWriteData) for oledWriteData
+    oled.o(i.setDisplayArea) refers to oled.o(i.oledWriteCommand) for oledWriteCommand
+    oled.o(i.setDisplayArea) refers to oled.o(.data) for .data
+    spi.o(i.spiInit) refers to n32l40x_rcc.o(i.RCC_ConfigPclk2) for RCC_ConfigPclk2
+    spi.o(i.spiInit) refers to n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk) for RCC_EnableAPB2PeriphClk
+    spi.o(i.spiInit) refers to n32l40x_gpio.o(i.GPIO_InitStruct) for GPIO_InitStruct
+    spi.o(i.spiInit) refers to n32l40x_gpio.o(i.GPIO_InitPeripheral) for GPIO_InitPeripheral
+    spi.o(i.spiInit) refers to n32l40x_spi.o(i.SPI_Init) for SPI_Init
+    spi.o(i.spiInit) refers to n32l40x_spi.o(i.SPI_SetNssLevel) for SPI_SetNssLevel
+    spi.o(i.spiInit) refers to n32l40x_spi.o(i.SPI_Enable) for SPI_Enable
+    spi.o(i.spiReadWirteByte) refers to n32l40x_spi.o(i.SPI_I2S_GetStatus) for SPI_I2S_GetStatus
+    spi.o(i.spiReadWirteByte) refers to n32l40x_spi.o(i.SPI_I2S_TransmitData) for SPI_I2S_TransmitData
+    spi.o(i.spiReadWirteByte) refers to n32l40x_spi.o(i.SPI_I2S_ReceiveData) for SPI_I2S_ReceiveData
+    delay.o(i.delayInit) refers to misc.o(i.SysTick_CLKSourceConfig) for SysTick_CLKSourceConfig
+    delay.o(i.delayInit) refers to system_n32l40x.o(.data) for SystemCoreClock
+    delay.o(i.delayInit) refers to delay.o(.data) for .data
+    delay.o(i.delayMs) refers to delay.o(.data) for .data
+    delay.o(i.delayUs) refers to delay.o(.data) for .data
+    usb_core.o(i.DataStageIn) refers to usb_regs.o(i.USB_GetEpTxAddr) for USB_GetEpTxAddr
+    usb_core.o(i.DataStageIn) refers to usb_mem.o(i.USB_CopyUserToPMABuf) for USB_CopyUserToPMABuf
+    usb_core.o(i.DataStageIn) refers to usb_regs.o(i.USB_SetEpTxCnt) for USB_SetEpTxCnt
+    usb_core.o(i.DataStageIn) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.DataStageIn) refers to usb_int.o(.data) for SaveTState
+    usb_core.o(i.DataStageIn) refers to usb_core.o(.data) for .data
+    usb_core.o(i.DataStageOut) refers to usb_regs.o(i.USB_GetEpRxAddr) for USB_GetEpRxAddr
+    usb_core.o(i.DataStageOut) refers to usb_mem.o(i.USB_CopyPMAToUserBuf) for USB_CopyPMAToUserBuf
+    usb_core.o(i.DataStageOut) refers to usb_regs.o(i.USB_SetEpTxCnt) for USB_SetEpTxCnt
+    usb_core.o(i.DataStageOut) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.DataStageOut) refers to usb_int.o(.data) for SaveTState
+    usb_core.o(i.Data_Setup0) refers to usb_core.o(i.DataStageIn) for DataStageIn
+    usb_core.o(i.Data_Setup0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Data_Setup0) refers to usb_core.o(i.Standard_GetStatus) for Standard_GetStatus
+    usb_core.o(i.Data_Setup0) refers to usb_prop.o(.data) for Device_Table
+    usb_core.o(i.Data_Setup0) refers to usb_core.o(i.Standard_GetConfiguration) for Standard_GetConfiguration
+    usb_core.o(i.Data_Setup0) refers to usb_core.o(i.Standard_GetInterface) for Standard_GetInterface
+    usb_core.o(i.Data_Setup0) refers to usb_core.o(.data) for .data
+    usb_core.o(i.Data_Setup0) refers to usb_int.o(.data) for SaveRState
+    usb_core.o(i.NoData_Setup0) refers to usb_core.o(i.Standard_SetConfiguration) for Standard_SetConfiguration
+    usb_core.o(i.NoData_Setup0) refers to usb_core.o(i.Standard_SetDeviceFeature) for Standard_SetDeviceFeature
+    usb_core.o(i.NoData_Setup0) refers to usb_core.o(i.Standard_ClearFeature) for Standard_ClearFeature
+    usb_core.o(i.NoData_Setup0) refers to usb_core.o(i.Standard_SetInterface) for Standard_SetInterface
+    usb_core.o(i.NoData_Setup0) refers to usb_core.o(i.Standard_SetEndPointFeature) for Standard_SetEndPointFeature
+    usb_core.o(i.NoData_Setup0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.NoData_Setup0) refers to usb_int.o(.data) for SaveTState
+    usb_core.o(i.Standard_ClearFeature) refers to usb_regs.o(i.USB_ClrDattogTx) for USB_ClrDattogTx
+    usb_core.o(i.Standard_ClearFeature) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    usb_core.o(i.Standard_ClearFeature) refers to usb_regs.o(i.USB_ClrDattogRx) for USB_ClrDattogRx
+    usb_core.o(i.Standard_ClearFeature) refers to usb_regs.o(i.USB_SetEpRxCnt) for USB_SetEpRxCnt
+    usb_core.o(i.Standard_ClearFeature) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_ClearFeature) refers to usb_prop.o(.data) for Device_Table
+    usb_core.o(i.Standard_ClearFeature) refers to usb_prop.o(.data) for Device_Property
+    usb_core.o(i.Standard_GetConfiguration) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_GetDescriptorData) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_GetInterface) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_GetStatus) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_GetStatus) refers to usb_core.o(.data) for .data
+    usb_core.o(i.Standard_SetConfiguration) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_SetConfiguration) refers to usb_prop.o(.data) for Device_Table
+    usb_core.o(i.Standard_SetDeviceFeature) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_SetEndPointFeature) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.Standard_SetEndPointFeature) refers to usb_prop.o(.data) for Device_Table
+    usb_core.o(i.Standard_SetInterface) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.USB_ProcessIn0) refers to usb_core.o(i.USB_ProcessPost0) for USB_ProcessPost0
+    usb_core.o(i.USB_ProcessIn0) refers to usb_core.o(i.DataStageIn) for DataStageIn
+    usb_core.o(i.USB_ProcessIn0) refers to usb_core.o(i.USB_SetDeviceAddress) for USB_SetDeviceAddress
+    usb_core.o(i.USB_ProcessIn0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.USB_ProcessOut0) refers to usb_core.o(i.USB_ProcessPost0) for USB_ProcessPost0
+    usb_core.o(i.USB_ProcessOut0) refers to usb_core.o(i.DataStageOut) for DataStageOut
+    usb_core.o(i.USB_ProcessOut0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.USB_ProcessPost0) refers to usb_regs.o(i.USB_SetEpRxCnt) for USB_SetEpRxCnt
+    usb_core.o(i.USB_ProcessPost0) refers to usb_prop.o(.data) for Device_Property
+    usb_core.o(i.USB_ProcessPost0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.USB_ProcessPost0) refers to usb_int.o(.data) for SaveRState
+    usb_core.o(i.USB_ProcessSetup0) refers to usb_regs.o(i.USB_ByteSwap) for USB_ByteSwap
+    usb_core.o(i.USB_ProcessSetup0) refers to usb_core.o(i.Data_Setup0) for Data_Setup0
+    usb_core.o(i.USB_ProcessSetup0) refers to usb_core.o(i.USB_ProcessPost0) for USB_ProcessPost0
+    usb_core.o(i.USB_ProcessSetup0) refers to usb_core.o(i.NoData_Setup0) for NoData_Setup0
+    usb_core.o(i.USB_ProcessSetup0) refers to usb_init.o(.data) for pInformation
+    usb_core.o(i.USB_SetDeviceAddress) refers to usb_prop.o(.data) for Device_Table
+    usb_init.o(i.USB_Init) refers to usb_init.o(.bss) for .bss
+    usb_init.o(i.USB_Init) refers to usb_init.o(.data) for .data
+    usb_init.o(i.USB_Init) refers to usb_prop.o(.data) for Device_Property
+    usb_init.o(i.USB_Init) refers to usb_prop.o(.data) for User_Standard_Requests
+    usb_int.o(i.USB_CorrectTransferHp) refers to usb_init.o(.data) for EPindex
+    usb_int.o(i.USB_CorrectTransferHp) refers to usb_istr.o(.data) for wIstr
+    usb_int.o(i.USB_CorrectTransferHp) refers to usb_istr.o(.data) for pEpInt_OUT
+    usb_int.o(i.USB_CorrectTransferHp) refers to usb_istr.o(.data) for pEpInt_IN
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_core.o(i.USB_ProcessIn0) for USB_ProcessIn0
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_core.o(i.USB_ProcessSetup0) for USB_ProcessSetup0
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_core.o(i.USB_ProcessOut0) for USB_ProcessOut0
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_int.o(.data) for .data
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_init.o(.data) for EPindex
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_istr.o(.data) for pEpInt_OUT
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_istr.o(.data) for pEpInt_IN
+    usb_int.o(i.USB_CorrectTransferLp) refers to usb_istr.o(.data) for wIstr
+    usb_mem.o(i.USB_CopyPMAToUserBuf) refers to usb_mem.o(.data) for .data
+    usb_mem.o(i.USB_CopyUserToPMABuf) refers to usb_mem.o(.data) for .data
+    usb_regs.o(i.USB_SetDouBleBuferEpStall) refers to usb_regs.o(i.USB_GetEndPoint) for USB_GetEndPoint
+    usb_sil.o(i.USB_SilInit) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_sil.o(i.USB_SilRead) refers to usb_regs.o(i.USB_GetEpRxCnt) for USB_GetEpRxCnt
+    usb_sil.o(i.USB_SilRead) refers to usb_regs.o(i.USB_GetEpRxAddr) for USB_GetEpRxAddr
+    usb_sil.o(i.USB_SilRead) refers to usb_mem.o(i.USB_CopyPMAToUserBuf) for USB_CopyPMAToUserBuf
+    usb_sil.o(i.USB_SilWrite) refers to usb_regs.o(i.USB_GetEpTxAddr) for USB_GetEpTxAddr
+    usb_sil.o(i.USB_SilWrite) refers to usb_mem.o(i.USB_CopyUserToPMABuf) for USB_CopyUserToPMABuf
+    usb_sil.o(i.USB_SilWrite) refers to usb_regs.o(i.USB_SetEpTxCnt) for USB_SetEpTxCnt
+    hw_config.o(i.EP1_IN_Callback) refers to usb_bot.o(i.Mass_Storage_In) for Mass_Storage_In
+    hw_config.o(i.EP2_OUT_Callback) refers to usb_bot.o(i.Mass_Storage_Out) for Mass_Storage_Out
+    hw_config.o(i.MAL_Config) refers to mass_mal.o(i.MAL_Init) for MAL_Init
+    hw_config.o(i.Set_System) refers to n32l40x_rcc.o(i.RCC_DeInit) for RCC_DeInit
+    hw_config.o(i.Set_System) refers to n32l40x_rcc.o(i.RCC_ConfigPll) for RCC_ConfigPll
+    hw_config.o(i.Set_System) refers to hw_config.o(i.MAL_Config) for MAL_Config
+    hw_config.o(i.Set_USBClock) refers to n32l40x_rcc.o(i.RCC_ConfigUsbClk) for RCC_ConfigUsbClk
+    hw_config.o(i.USB_Config) refers to hw_config.o(i.USB_Interrupts_Config) for USB_Interrupts_Config
+    hw_config.o(i.USB_Config) refers to hw_config.o(i.Set_USBClock) for Set_USBClock
+    hw_config.o(i.USB_Config) refers to n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk) for RCC_EnableAPB1PeriphClk
+    hw_config.o(i.USB_Interrupts_Config) refers to misc.o(i.NVIC_PriorityGroupConfig) for NVIC_PriorityGroupConfig
+    hw_config.o(i.USB_Interrupts_Config) refers to misc.o(i.NVIC_Init) for NVIC_Init
+    hw_config.o(i.USB_Interrupts_Config) refers to n32l40x_exti.o(i.EXTI_ClrITPendBit) for EXTI_ClrITPendBit
+    hw_config.o(i.USB_Interrupts_Config) refers to n32l40x_exti.o(i.EXTI_InitPeripheral) for EXTI_InitPeripheral
+    usb_bot.o(i.Bot_Abort) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    usb_bot.o(i.Bot_Abort) refers to usb_regs.o(i.SetEPRxStatus) for SetEPRxStatus
+    usb_bot.o(i.CBW_Decode) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_bot.o(i.CBW_Decode) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_RequestSense_Cmd) for SCSI_RequestSense_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Inquiry_Cmd) for SCSI_Inquiry_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Start_Stop_Unit_Cmd) for SCSI_Start_Stop_Unit_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_ModeSense6_Cmd) for SCSI_ModeSense6_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_ModeSense10_Cmd) for SCSI_ModeSense10_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) for SCSI_ReadFormatCapacity_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) for SCSI_ReadCapacity10_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_TestUnitReady_Cmd) for SCSI_TestUnitReady_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Read10_Cmd) for SCSI_Read10_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Write10_Cmd) for SCSI_Write10_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Verify10_Cmd) for SCSI_Verify10_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Format_Cmd) for SCSI_Format_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_scsi.o(i.SCSI_Invalid_Cmd) for SCSI_Invalid_Cmd
+    usb_bot.o(i.CBW_Decode) refers to usb_bot.o(.data) for .data
+    usb_bot.o(i.CBW_Decode) refers to usb_bot.o(.bss) for .bss
+    usb_bot.o(i.CBW_Decode) refers to mass_mal.o(.data) for Max_Lun
+    usb_bot.o(i.Mass_Storage_In) refers to usb_regs.o(i.SetEPRxStatus) for SetEPRxStatus
+    usb_bot.o(i.Mass_Storage_In) refers to usb_regs.o(i.USB_GetEpRxSts) for USB_GetEpRxSts
+    usb_bot.o(i.Mass_Storage_In) refers to usb_scsi.o(i.SCSI_Read10_Cmd) for SCSI_Read10_Cmd
+    usb_bot.o(i.Mass_Storage_In) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_bot.o(i.Mass_Storage_In) refers to usb_bot.o(.data) for .data
+    usb_bot.o(i.Mass_Storage_In) refers to usb_bot.o(.bss) for .bss
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_sil.o(i.USB_SilRead) for USB_SilRead
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_bot.o(i.CBW_Decode) for CBW_Decode
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_scsi.o(i.SCSI_Write10_Cmd) for SCSI_Write10_Cmd
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_bot.o(.bss) for .bss
+    usb_bot.o(i.Mass_Storage_Out) refers to usb_bot.o(.data) for .data
+    usb_bot.o(i.Set_CSW) refers to usb_sil.o(i.USB_SilWrite) for USB_SilWrite
+    usb_bot.o(i.Set_CSW) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    usb_bot.o(i.Set_CSW) refers to usb_bot.o(.bss) for .bss
+    usb_bot.o(i.Set_CSW) refers to usb_bot.o(.data) for .data
+    usb_bot.o(i.Transfer_Data_Request) refers to usb_sil.o(i.USB_SilWrite) for USB_SilWrite
+    usb_bot.o(i.Transfer_Data_Request) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    usb_bot.o(i.Transfer_Data_Request) refers to usb_bot.o(.data) for .data
+    usb_bot.o(i.Transfer_Data_Request) refers to usb_bot.o(.bss) for .bss
+    usb_istr.o(i.USB_Istr) refers to usb_int.o(i.USB_CorrectTransferLp) for USB_CorrectTransferLp
+    usb_istr.o(i.USB_Istr) refers to usb_pwr.o(i.Resume) for Resume
+    usb_istr.o(i.USB_Istr) refers to usb_pwr.o(i.Suspend) for Suspend
+    usb_istr.o(i.USB_Istr) refers to usb_istr.o(.data) for .data
+    usb_istr.o(i.USB_Istr) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_istr.o(i.USB_Istr) refers to usb_prop.o(.data) for Device_Property
+    usb_istr.o(i.USB_Istr) refers to usb_pwr.o(.data) for fSuspendEnabled
+    usb_istr.o(.data) refers to hw_config.o(i.EP1_IN_Callback) for EP1_IN_Callback
+    usb_istr.o(.data) refers to usb_core.o(i.USB_ProcessNop) for USB_ProcessNop
+    usb_istr.o(.data) refers to usb_core.o(i.USB_ProcessNop) for USB_ProcessNop
+    usb_istr.o(.data) refers to hw_config.o(i.EP2_OUT_Callback) for EP2_OUT_Callback
+    usb_prop.o(i.Get_Max_Lun) refers to mass_mal.o(.data) for Max_Lun
+    usb_prop.o(i.Get_Max_Lun) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_Data_Setup) refers to usb_prop.o(i.Get_Max_Lun) for Get_Max_Lun
+    usb_prop.o(i.MASS_Data_Setup) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_GetConfigDescriptor) refers to usb_core.o(i.Standard_GetDescriptorData) for Standard_GetDescriptorData
+    usb_prop.o(i.MASS_GetConfigDescriptor) refers to usb_prop.o(.data) for .data
+    usb_prop.o(i.MASS_GetDeviceDescriptor) refers to usb_core.o(i.Standard_GetDescriptorData) for Standard_GetDescriptorData
+    usb_prop.o(i.MASS_GetDeviceDescriptor) refers to usb_prop.o(.data) for .data
+    usb_prop.o(i.MASS_GetStringDescriptor) refers to usb_core.o(i.Standard_GetDescriptorData) for Standard_GetDescriptorData
+    usb_prop.o(i.MASS_GetStringDescriptor) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_GetStringDescriptor) refers to usb_prop.o(.data) for .data
+    usb_prop.o(i.MASS_NoData_Setup) refers to usb_regs.o(i.USB_ClrDattogTx) for USB_ClrDattogTx
+    usb_prop.o(i.MASS_NoData_Setup) refers to usb_regs.o(i.USB_ClrDattogRx) for USB_ClrDattogRx
+    usb_prop.o(i.MASS_NoData_Setup) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_NoData_Setup) refers to usb_bot.o(.bss) for CBW
+    usb_prop.o(i.MASS_NoData_Setup) refers to usb_bot.o(.data) for Bot_State
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetBuftab) for USB_SetBuftab
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetEpType) for USB_SetEpType
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetEpRxAddr) for USB_SetEpRxAddr
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetEpRxCnt) for USB_SetEpRxCnt
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetEpTxAddr) for USB_SetEpTxAddr
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_ClrStsOut) for USB_ClrStsOut
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.USB_SetEpRxValid) for USB_SetEpRxValid
+    usb_prop.o(i.MASS_Reset) refers to usb_regs.o(i.SetEPRxStatus) for SetEPRxStatus
+    usb_prop.o(i.MASS_Reset) refers to usb_core.o(i.USB_SetDeviceAddress) for USB_SetDeviceAddress
+    usb_prop.o(i.MASS_Reset) refers to usb_init.o(.bss) for Device_Info
+    usb_prop.o(i.MASS_Reset) refers to usb_desc.o(.constdata) for MASS_ConfigDescriptor
+    usb_prop.o(i.MASS_Reset) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_Reset) refers to usb_prop.o(.data) for .data
+    usb_prop.o(i.MASS_Reset) refers to usb_pwr.o(.data) for bDeviceState
+    usb_prop.o(i.MASS_Reset) refers to usb_bot.o(.bss) for CBW
+    usb_prop.o(i.MASS_Reset) refers to usb_bot.o(.data) for Bot_State
+    usb_prop.o(i.MASS_init) refers to usb_pwr.o(i.PowerOn) for PowerOn
+    usb_prop.o(i.MASS_init) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.MASS_init) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_prop.o(i.MASS_init) refers to usb_pwr.o(.data) for bDeviceState
+    usb_prop.o(i.Mass_Storage_ClearFeature) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_prop.o(i.Mass_Storage_ClearFeature) refers to usb_bot.o(.bss) for CBW
+    usb_prop.o(i.Mass_Storage_SetConfiguration) refers to usb_regs.o(i.USB_ClrDattogTx) for USB_ClrDattogTx
+    usb_prop.o(i.Mass_Storage_SetConfiguration) refers to usb_regs.o(i.USB_ClrDattogRx) for USB_ClrDattogRx
+    usb_prop.o(i.Mass_Storage_SetConfiguration) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(i.Mass_Storage_SetConfiguration) refers to usb_pwr.o(.data) for bDeviceState
+    usb_prop.o(i.Mass_Storage_SetConfiguration) refers to usb_bot.o(.data) for Bot_State
+    usb_prop.o(i.Mass_Storage_SetDeviceAddress) refers to usb_pwr.o(.data) for bDeviceState
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_DeviceDescriptor
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_ConfigDescriptor
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_init) for MASS_init
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_Reset) for MASS_Reset
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_Status_In) for MASS_Status_In
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_Status_Out) for MASS_Status_Out
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_Data_Setup) for MASS_Data_Setup
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_NoData_Setup) for MASS_NoData_Setup
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_Get_Interface_Setting) for MASS_Get_Interface_Setting
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_GetDeviceDescriptor) for MASS_GetDeviceDescriptor
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_GetConfigDescriptor) for MASS_GetConfigDescriptor
+    usb_prop.o(.data) refers to usb_prop.o(i.MASS_GetStringDescriptor) for MASS_GetStringDescriptor
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_StringLangID
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_StringVendor
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_StringProduct
+    usb_prop.o(.data) refers to usb_desc.o(.data) for MASS_StringSerial
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for MASS_StringInterface
+    usb_prop.o(.data) refers to usb_core.o(i.USB_ProcessNop) for USB_ProcessNop
+    usb_prop.o(.data) refers to usb_prop.o(i.Mass_Storage_SetConfiguration) for Mass_Storage_SetConfiguration
+    usb_prop.o(.data) refers to usb_prop.o(i.Mass_Storage_ClearFeature) for Mass_Storage_ClearFeature
+    usb_prop.o(.data) refers to usb_prop.o(i.Mass_Storage_SetDeviceAddress) for Mass_Storage_SetDeviceAddress
+    usb_pwr.o(i.PowerOn) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_pwr.o(i.Resume) refers to usb_pwr.o(i.Resume_Init) for Resume_Init
+    usb_pwr.o(i.Resume) refers to usb_pwr.o(.data) for .data
+    usb_pwr.o(i.Suspend) refers to usb_pwr.o(.bss) for .bss
+    usb_scsi.o(i.SCSI_Address_Management) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Address_Management) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Address_Management) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Address_Management) refers to mass_mal.o(.data) for Mass_Block_Count
+    usb_scsi.o(i.SCSI_Address_Management) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Format_Cmd) refers to mass_mal.o(i.MAL_GetStatus) for MAL_GetStatus
+    usb_scsi.o(i.SCSI_Format_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Format_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Format_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Format_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Inquiry_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_Inquiry_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Inquiry_Cmd) refers to scsi_data.o(.data) for Page00_Inquiry_Data
+    usb_scsi.o(i.SCSI_Inquiry_Cmd) refers to scsi_data.o(.data) for Standard_Inquiry_Data2
+    usb_scsi.o(i.SCSI_Inquiry_Cmd) refers to scsi_data.o(.data) for Standard_Inquiry_Data
+    usb_scsi.o(i.SCSI_Invalid_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Invalid_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Invalid_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Invalid_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_ModeSense10_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_ModeSense10_Cmd) refers to scsi_data.o(.data) for Mode_Sense10_data
+    usb_scsi.o(i.SCSI_ModeSense6_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_ModeSense6_Cmd) refers to scsi_data.o(.data) for Mode_Sense6_data
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to memory.o(i.Read_Memory) for Read_Memory
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_scsi.o(i.SCSI_Address_Management) for SCSI_Address_Management
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_bot.o(.data) for Bot_State
+    usb_scsi.o(i.SCSI_Read10_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to mass_mal.o(i.MAL_GetStatus) for MAL_GetStatus
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to mass_mal.o(.data) for Mass_Block_Count
+    usb_scsi.o(i.SCSI_ReadCapacity10_Cmd) refers to scsi_data.o(.data) for ReadCapacity10_Data
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to mass_mal.o(i.MAL_GetStatus) for MAL_GetStatus
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to mass_mal.o(.data) for Mass_Block_Count
+    usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd) refers to scsi_data.o(.data) for ReadFormatCapacity_Data
+    usb_scsi.o(i.SCSI_RequestSense_Cmd) refers to usb_bot.o(i.Transfer_Data_Request) for Transfer_Data_Request
+    usb_scsi.o(i.SCSI_RequestSense_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_RequestSense_Cmd) refers to scsi_data.o(.data) for Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Start_Stop_Unit_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_TestUnitReady_Cmd) refers to mass_mal.o(i.MAL_GetStatus) for MAL_GetStatus
+    usb_scsi.o(i.SCSI_TestUnitReady_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_TestUnitReady_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_TestUnitReady_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_TestUnitReady_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Valid_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Valid_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Valid_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Valid_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Verify10_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Verify10_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Verify10_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Verify10_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to memory.o(i.Write_Memory) for Write_Memory
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_scsi.o(i.SCSI_Address_Management) for SCSI_Address_Management
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_regs.o(i.SetEPRxStatus) for SetEPRxStatus
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_bot.o(i.Bot_Abort) for Bot_Abort
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_scsi.o(i.Set_Scsi_Sense_Data) for Set_Scsi_Sense_Data
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_bot.o(.data) for Bot_State
+    usb_scsi.o(i.SCSI_Write10_Cmd) refers to usb_bot.o(.bss) for CBW
+    usb_scsi.o(i.Set_Scsi_Sense_Data) refers to scsi_data.o(.data) for Scsi_Sense_Data
+    mass_mal.o(i.Jump_To_App) refers to mass_mal.o(.data) for .data
+    mass_mal.o(i.MAL_GetStatus) refers to mass_mal.o(.data) for .data
+    mass_mal.o(i.MAL_Init) refers to n32l40x_flash.o(i.FLASH_Unlock) for FLASH_Unlock
+    mass_mal.o(i.MAL_Read) refers to fat16.o(i.FATReadLBA) for FATReadLBA
+    mass_mal.o(i.MAL_Read) refers to mass_mal.o(i.readFlashManyData) for readFlashManyData
+    mass_mal.o(i.MAL_Write) refers to fat16.o(i.FATWriteLBA) for FATWriteLBA
+    mass_mal.o(i.readFlashManyData) refers to mass_mal.o(i.readFlashOneData) for readFlashOneData
+    mass_mal.o(i.writeFlashData) refers to n32l40x_flash.o(i.FLASH_Unlock) for FLASH_Unlock
+    mass_mal.o(i.writeFlashData) refers to n32l40x_flash.o(i.FLASH_EraseOnePage) for FLASH_EraseOnePage
+    mass_mal.o(i.writeFlashData) refers to mass_mal.o(i.writeFlashNotCheck) for writeFlashNotCheck
+    mass_mal.o(i.writeFlashData) refers to n32l40x_flash.o(i.FLASH_Lock) for FLASH_Lock
+    mass_mal.o(i.writeFlashNotCheck) refers to n32l40x_flash.o(i.FLASH_ProgramWord) for FLASH_ProgramWord
+    memory.o(i.Read_Memory) refers to usb_sil.o(i.USB_SilWrite) for USB_SilWrite
+    memory.o(i.Read_Memory) refers to usb_regs.o(i.USB_SetEpTxCnt) for USB_SetEpTxCnt
+    memory.o(i.Read_Memory) refers to usb_regs.o(i.SetEPTxStatus) for SetEPTxStatus
+    memory.o(i.Read_Memory) refers to mass_mal.o(i.MAL_Read) for MAL_Read
+    memory.o(i.Read_Memory) refers to memory.o(.data) for .data
+    memory.o(i.Read_Memory) refers to mass_mal.o(.data) for Mass_Block_Size
+    memory.o(i.Read_Memory) refers to memory.o(.bss) for .bss
+    memory.o(i.Read_Memory) refers to usb_bot.o(.bss) for CSW
+    memory.o(i.Read_Memory) refers to usb_bot.o(.data) for Bot_State
+    memory.o(i.Write_Memory) refers to mass_mal.o(i.MAL_Write) for MAL_Write
+    memory.o(i.Write_Memory) refers to usb_regs.o(i.SetEPRxStatus) for SetEPRxStatus
+    memory.o(i.Write_Memory) refers to usb_bot.o(i.Set_CSW) for Set_CSW
+    memory.o(i.Write_Memory) refers to memory.o(.data) for .data
+    memory.o(i.Write_Memory) refers to mass_mal.o(.data) for Mass_Block_Size
+    memory.o(i.Write_Memory) refers to usb_bot.o(.bss) for Bulk_Data_Buff
+    memory.o(i.Write_Memory) refers to memory.o(.bss) for .bss
+    memory.o(i.Write_Memory) refers to usb_bot.o(.data) for Data_Len
+    memory.o(i.Write_Memory) refers to main.o(.data) for count
+    fat16.o(i.FATReadLBA) refers to fat16.o(.constdata) for .constdata
+    fat16.o(i.FATReadLBA) refers to fat16.o(.data) for .data
+    fat16.o(i.FATSetStatusFileName) refers to strlen.o(.text) for strlen
+    fat16.o(i.FATSetStatusFileName) refers to fat16.o(.data) for .data
+    fat16.o(i.FATWriteLBA) refers to fat16.o(i.FAT_DataSectorWriteRequest) for FAT_DataSectorWriteRequest
+    fat16.o(i.FATWriteLBA) refers to fat16.o(i.FAT_RootDirWriteRequest) for FAT_RootDirWriteRequest
+    fat16.o(i.FATWriteLBA) refers to hex.o(i.hex_newobject) for hex_newobject
+    fat16.o(i.FATWriteLBA) refers to fat16.o(.data) for .data
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to memcmp.o(.text) for memcmp
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to fat16.o(i.fat16_string_length) for fat16_string_length
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to fat16.o(i.fat16_memory_cmp) for fat16_memory_cmp
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to n32l40x_flash.o(i.FLASH_Unlock) for FLASH_Unlock
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to n32l40x_flash.o(i.FLASH_EraseOnePage) for FLASH_EraseOnePage
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to n32l40x_flash.o(i.FLASH_ProgramWord) for FLASH_ProgramWord
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to fat16.o(.bss) for .bss
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to fat16.o(.data) for .data
+    fat16.o(i.FAT_DataSectorWriteRequest) refers to main.o(.data) for system_info
+    fat16.o(i.FAT_RootDirWriteRequest) refers to memcpya.o(.text) for __aeabi_memcpy4
+    fat16.o(i.FAT_RootDirWriteRequest) refers to memseta.o(.text) for __aeabi_memclr4
+    fat16.o(i.FAT_RootDirWriteRequest) refers to fat16.o(.bss) for .bss
+    hex.o(i.hex_ascii2byte) refers to hex.o(.constdata) for .constdata
+    hex.o(i.hex_findobject) refers to hex.o(i.hex_resetobject) for hex_resetobject
+    hex.o(i.hex_findobject) refers to hex.o(i.hex_ascii2byte) for hex_ascii2byte
+    hex.o(i.hex_findobject) refers to memcpya.o(.text) for __aeabi_memcpy
+    hex.o(i.hex_findobject) refers to hex.o(.constdata) for .constdata
+    hex.o(i.hex_newobject) refers to hex.o(.bss) for .bss
+    hex.o(i.hex_resetobject) refers to memseta.o(.text) for __aeabi_memclr
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000F) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$00000011) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry12b.o(.ARM.Collect$$$$0000000E) for __rt_lib_shutdown_fini
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to startup_n32l40x.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to startup_n32l40x.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(i.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(i.main) for main
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing startup_n32l40x.o(HEAP), (768 bytes).
+    Removing n32l40x_it.o(.rev16_text), (4 bytes).
+    Removing n32l40x_it.o(.revsh_text), (4 bytes).
+    Removing n32l40x_it.o(.rrx_text), (6 bytes).
+    Removing n32l40x_it.o(i.DMA_IRQ_HANDLER), (2 bytes).
+    Removing system_n32l40x.o(.rev16_text), (4 bytes).
+    Removing system_n32l40x.o(.revsh_text), (4 bytes).
+    Removing system_n32l40x.o(.rrx_text), (6 bytes).
+    Removing system_n32l40x.o(i.ConfigMRVoltage1_1V), (92 bytes).
+    Removing system_n32l40x.o(i.SystemCoreClockUpdate), (204 bytes).
+    Removing system_n32l40x.o(.constdata), (44 bytes).
+    Removing misc.o(.rev16_text), (4 bytes).
+    Removing misc.o(.revsh_text), (4 bytes).
+    Removing misc.o(.rrx_text), (6 bytes).
+    Removing misc.o(i.NVIC_SetVectorTable), (176 bytes).
+    Removing misc.o(i.NVIC_SystemLPConfig), (176 bytes).
+    Removing n32l40x_exti.o(.rev16_text), (4 bytes).
+    Removing n32l40x_exti.o(.revsh_text), (4 bytes).
+    Removing n32l40x_exti.o(.rrx_text), (6 bytes).
+    Removing n32l40x_exti.o(i.EXTI_ClrStatusFlag), (116 bytes).
+    Removing n32l40x_exti.o(i.EXTI_DeInit), (36 bytes).
+    Removing n32l40x_exti.o(i.EXTI_GetITStatus), (280 bytes).
+    Removing n32l40x_exti.o(i.EXTI_GetStatusFlag), (268 bytes).
+    Removing n32l40x_exti.o(i.EXTI_InitStruct), (14 bytes).
+    Removing n32l40x_exti.o(i.EXTI_RTCTimeStampSel), (196 bytes).
+    Removing n32l40x_exti.o(i.EXTI_TriggerSWInt), (120 bytes).
+    Removing n32l40x_flash.o(.rev16_text), (4 bytes).
+    Removing n32l40x_flash.o(.revsh_text), (4 bytes).
+    Removing n32l40x_flash.o(.rrx_text), (6 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ConfigALLOptionByte), (896 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ConfigUserOB), (424 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ConfigUserOB2), (560 bytes).
+    Removing n32l40x_flash.o(i.FLASH_EnWriteProtection), (168 bytes).
+    Removing n32l40x_flash.o(i.FLASH_EraseOB), (164 bytes).
+    Removing n32l40x_flash.o(i.FLASH_FLASHSleepModeCmd), (132 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetFLASHSleepModeSTS), (20 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetFlagSTS), (168 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetLowVoltageModeSTS), (20 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetPrefetchBufSTS), (20 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetReadOutProtectionL2STS), (20 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetReadOutProtectionSTS), (20 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetSMPSELStatus), (24 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetUserOB), (12 bytes).
+    Removing n32l40x_flash.o(i.FLASH_GetWriteProtectionOB), (12 bytes).
+    Removing n32l40x_flash.o(i.FLASH_INTConfig), (180 bytes).
+    Removing n32l40x_flash.o(i.FLASH_LowVoltageModeCmd), (128 bytes).
+    Removing n32l40x_flash.o(i.FLASH_MassErase), (64 bytes).
+    Removing n32l40x_flash.o(i.FLASH_PrefetchBufSet), (152 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ProgramOBData), (204 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ReadOutProtectionL1), (288 bytes).
+    Removing n32l40x_flash.o(i.FLASH_ReadOutProtectionL2_ENABLE), (196 bytes).
+    Removing n32l40x_flash.o(i.FLASH_SetLatency), (140 bytes).
+    Removing n32l40x_flash.o(i.FLASH_SetSMPSELStatus), (148 bytes).
+    Removing n32l40x_flash.o(i.FLASH_iCacheCmd), (140 bytes).
+    Removing n32l40x_flash.o(i.FLASH_iCacheRST), (16 bytes).
+    Removing n32l40x_gpio.o(.rev16_text), (4 bytes).
+    Removing n32l40x_gpio.o(.revsh_text), (4 bytes).
+    Removing n32l40x_gpio.o(.rrx_text), (6 bytes).
+    Removing n32l40x_gpio.o(i.AFIO_ConfigADCExternalTrigRemap), (404 bytes).
+    Removing n32l40x_gpio.o(i.AFIO_ConfigSPINSSMode), (184 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_AFIOInitDefault), (22 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ConfigEXTILine), (276 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ConfigEventOutput), (328 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ConfigPinLock), (196 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ConfigPinRemap), (420 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_CtrlEventOutput), (124 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_DeInit), (532 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_InitStruct), (22 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ReadInputData), (152 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ReadOutputData), (152 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_ReadOutputDataBit), (276 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_SetBitsHigh16), (152 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_Write), (152 bytes).
+    Removing n32l40x_gpio.o(i.GPIO_WriteBit), (320 bytes).
+    Removing n32l40x_rcc.o(.rev16_text), (4 bytes).
+    Removing n32l40x_rcc.o(.revsh_text), (4 bytes).
+    Removing n32l40x_rcc.o(.rrx_text), (6 bytes).
+    Removing n32l40x_rcc.o(i.LSE_XtalConfig), (36 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ClrFlag), (24 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ClrIntPendingBit), (164 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ClrSRAMParityErrorFlag), (132 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigAdc1mClk), (392 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigAdcHclk), (172 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigAdcPllClk), (272 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigHclk), (160 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigHse), (160 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigHsi), (128 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigInt), (196 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigLPTIMClk), (180 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigLPUARTClk), (140 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigLSXClk), (140 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigLse), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigMco), (144 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigMcoClkPre), (224 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigMsi), (220 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigPclk1), (148 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigPclk2), (148 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigRngcClk), (320 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigRtcClk), (152 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigSRAMParityErrorInt), (188 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigSRAMParityErrorRESET), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigSysclk), (144 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigTim18Clk), (140 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigTrng1mClk), (396 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigUCDRClk), (208 bytes).
+    Removing n32l40x_rcc.o(i.RCC_ConfigUSBXTALESSMode), (148 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableAHBPeriphClk), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableAHBPeriphReset), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableAPB1PeriphReset), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableAPB2PeriphReset), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableClockSecuritySystem), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableHsi), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableLSEClockSecuritySystem), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableLowPowerReset), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableLsi), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableMsi), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnablePll), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableRETPeriphClk), (188 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableRETPeriphReset), (192 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableRtcClk), (120 bytes).
+    Removing n32l40x_rcc.o(i.RCC_EnableTrng1mClk), (136 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetClocksFreqValue), (260 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetFlagStatus), (212 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetIntStatus), (148 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetLPTIMClkSrc), (16 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetLPUARTClkSrc), (16 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetLSEClockSecuritySystemStatus), (20 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetLSXClkSrc), (16 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetRTCClkSrc), (16 bytes).
+    Removing n32l40x_rcc.o(i.RCC_GetSysclkSrc), (16 bytes).
+    Removing n32l40x_rcc.o(i.RCC_SetHsiCalibValue), (136 bytes).
+    Removing n32l40x_rcc.o(i.RCC_SetMsiCalibValue), (20 bytes).
+    Removing n32l40x_rcc.o(i.RCC_WaitHseStable), (48 bytes).
+    Removing n32l40x_rcc.o(i.RCC_WaitHsiStable), (48 bytes).
+    Removing n32l40x_rcc.o(i.RCC_WaitMsiStable), (48 bytes).
+    Removing n32l40x_rcc.o(.constdata), (92 bytes).
+    Removing n32l40x_spi.o(.rev16_text), (4 bytes).
+    Removing n32l40x_spi.o(.revsh_text), (4 bytes).
+    Removing n32l40x_spi.o(.rrx_text), (6 bytes).
+    Removing n32l40x_spi.o(i.I2S_Enable), (184 bytes).
+    Removing n32l40x_spi.o(i.I2S_Init), (712 bytes).
+    Removing n32l40x_spi.o(i.I2S_InitStruct), (18 bytes).
+    Removing n32l40x_spi.o(i.SPI_ConfigBidirectionalMode), (204 bytes).
+    Removing n32l40x_spi.o(i.SPI_ConfigDataLen), (180 bytes).
+    Removing n32l40x_spi.o(i.SPI_Enable), (184 bytes).
+    Removing n32l40x_spi.o(i.SPI_EnableCalculateCrc), (184 bytes).
+    Removing n32l40x_spi.o(i.SPI_GetCRCDat), (164 bytes).
+    Removing n32l40x_spi.o(i.SPI_GetCRCPoly), (116 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_ClrCRCErrFlag), (172 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_ClrITPendingBit), (176 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_DeInit), (164 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_EnableDma), (232 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_EnableInt), (248 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_GetIntStatus), (224 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_GetStatus), (208 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_ReceiveData), (116 bytes).
+    Removing n32l40x_spi.o(i.SPI_I2S_TransmitData), (120 bytes).
+    Removing n32l40x_spi.o(i.SPI_Init), (756 bytes).
+    Removing n32l40x_spi.o(i.SPI_InitStruct), (24 bytes).
+    Removing n32l40x_spi.o(i.SPI_SSOutputEnable), (184 bytes).
+    Removing n32l40x_spi.o(i.SPI_SetNssLevel), (204 bytes).
+    Removing n32l40x_spi.o(i.SPI_TransmitCrcNext), (124 bytes).
+    Removing main.o(.rev16_text), (4 bytes).
+    Removing main.o(.revsh_text), (4 bytes).
+    Removing main.o(.rrx_text), (6 bytes).
+    Removing main.o(.data), (1 bytes).
+    Removing main.o(.data), (4 bytes).
+    Removing oled.o(.rev16_text), (4 bytes).
+    Removing oled.o(.revsh_text), (4 bytes).
+    Removing oled.o(.rrx_text), (6 bytes).
+    Removing oled.o(i.Dis_Direction_Set), (144 bytes).
+    Removing oled.o(i.displayDecimalism), (226 bytes).
+    Removing oled.o(i.oledGpioInit), (104 bytes).
+    Removing oled.o(i.oledInit), (172 bytes).
+    Removing oled.o(i.oledReset), (40 bytes).
+    Removing spi.o(.rev16_text), (4 bytes).
+    Removing spi.o(.revsh_text), (4 bytes).
+    Removing spi.o(.rrx_text), (6 bytes).
+    Removing spi.o(i.spiInit), (144 bytes).
+    Removing spi.o(i.spiReadWirteByte), (92 bytes).
+    Removing delay.o(.rev16_text), (4 bytes).
+    Removing delay.o(.revsh_text), (4 bytes).
+    Removing delay.o(.rrx_text), (6 bytes).
+    Removing delay.o(i.delayUs), (52 bytes).
+    Removing usb_core.o(.rev16_text), (4 bytes).
+    Removing usb_core.o(.revsh_text), (4 bytes).
+    Removing usb_core.o(.rrx_text), (6 bytes).
+    Removing usb_init.o(.rev16_text), (4 bytes).
+    Removing usb_init.o(.revsh_text), (4 bytes).
+    Removing usb_init.o(.rrx_text), (6 bytes).
+    Removing usb_init.o(.data), (2 bytes).
+    Removing usb_int.o(.rev16_text), (4 bytes).
+    Removing usb_int.o(.revsh_text), (4 bytes).
+    Removing usb_int.o(.rrx_text), (6 bytes).
+    Removing usb_int.o(i.USB_CorrectTransferHp), (132 bytes).
+    Removing usb_mem.o(.rev16_text), (4 bytes).
+    Removing usb_mem.o(.revsh_text), (4 bytes).
+    Removing usb_mem.o(.rrx_text), (6 bytes).
+    Removing usb_regs.o(.rev16_text), (4 bytes).
+    Removing usb_regs.o(.revsh_text), (4 bytes).
+    Removing usb_regs.o(.rrx_text), (6 bytes).
+    Removing usb_regs.o(i.GetEPDblBufDir), (64 bytes).
+    Removing usb_regs.o(i.USB_ClrEpCtrsRx), (28 bytes).
+    Removing usb_regs.o(i.USB_ClrEpCtrsTx), (28 bytes).
+    Removing usb_regs.o(i.USB_ClrEpDoubleBufer), (32 bytes).
+    Removing usb_regs.o(i.USB_ClrEpKind), (32 bytes).
+    Removing usb_regs.o(i.USB_DattogRx), (32 bytes).
+    Removing usb_regs.o(i.USB_DattogTx), (32 bytes).
+    Removing usb_regs.o(i.USB_FreeUserBuf), (60 bytes).
+    Removing usb_regs.o(i.USB_GetAddr), (12 bytes).
+    Removing usb_regs.o(i.USB_GetBTABLE), (12 bytes).
+    Removing usb_regs.o(i.USB_GetCtrl), (12 bytes).
+    Removing usb_regs.o(i.USB_GetEndPoint), (20 bytes).
+    Removing usb_regs.o(i.USB_GetEpAddress), (20 bytes).
+    Removing usb_regs.o(i.USB_GetEpDblBuf0Addr), (28 bytes).
+    Removing usb_regs.o(i.USB_GetEpDblBuf0Cnt), (32 bytes).
+    Removing usb_regs.o(i.USB_GetEpDblBuf1Addr), (32 bytes).
+    Removing usb_regs.o(i.USB_GetEpDblBuf1Cnt), (32 bytes).
+    Removing usb_regs.o(i.USB_GetEpTxCnt), (32 bytes).
+    Removing usb_regs.o(i.USB_GetEpTxSts), (24 bytes).
+    Removing usb_regs.o(i.USB_GetEpType), (24 bytes).
+    Removing usb_regs.o(i.USB_GetFn), (12 bytes).
+    Removing usb_regs.o(i.USB_GetRxStallSts), (28 bytes).
+    Removing usb_regs.o(i.USB_GetSts), (12 bytes).
+    Removing usb_regs.o(i.USB_GetTxStallSts), (28 bytes).
+    Removing usb_regs.o(i.USB_SetAddr), (12 bytes).
+    Removing usb_regs.o(i.USB_SetCtrl), (12 bytes).
+    Removing usb_regs.o(i.USB_SetDouBleBuferEpStall), (52 bytes).
+    Removing usb_regs.o(i.USB_SetEndPoint), (16 bytes).
+    Removing usb_regs.o(i.USB_SetEpAddress), (36 bytes).
+    Removing usb_regs.o(i.USB_SetEpCntRxReg), (42 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuf0Addr), (32 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuf0Cnt), (96 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuf1Addr), (32 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuf1Cnt), (96 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuferAddr), (52 bytes).
+    Removing usb_regs.o(i.USB_SetEpDblBuferCnt), (192 bytes).
+    Removing usb_regs.o(i.USB_SetEpDoubleBufer), (36 bytes).
+    Removing usb_regs.o(i.USB_SetEpKind), (36 bytes).
+    Removing usb_regs.o(i.USB_SetEpTxValid), (40 bytes).
+    Removing usb_regs.o(i.USB_SetSts), (12 bytes).
+    Removing usb_regs.o(i.USB_SetStsOut), (36 bytes).
+    Removing usb_regs.o(i.USB_ToWord), (6 bytes).
+    Removing usb_sil.o(.rev16_text), (4 bytes).
+    Removing usb_sil.o(.revsh_text), (4 bytes).
+    Removing usb_sil.o(.rrx_text), (6 bytes).
+    Removing usb_sil.o(i.USB_SilInit), (32 bytes).
+    Removing hw_config.o(.rev16_text), (4 bytes).
+    Removing hw_config.o(.revsh_text), (4 bytes).
+    Removing hw_config.o(.rrx_text), (6 bytes).
+    Removing usb_bot.o(.rev16_text), (4 bytes).
+    Removing usb_bot.o(.revsh_text), (4 bytes).
+    Removing usb_bot.o(.rrx_text), (6 bytes).
+    Removing usb_desc.o(.rev16_text), (4 bytes).
+    Removing usb_desc.o(.revsh_text), (4 bytes).
+    Removing usb_desc.o(.rrx_text), (6 bytes).
+    Removing usb_istr.o(.rev16_text), (4 bytes).
+    Removing usb_istr.o(.revsh_text), (4 bytes).
+    Removing usb_istr.o(.rrx_text), (6 bytes).
+    Removing usb_prop.o(.rev16_text), (4 bytes).
+    Removing usb_prop.o(.revsh_text), (4 bytes).
+    Removing usb_prop.o(.rrx_text), (6 bytes).
+    Removing usb_pwr.o(.rev16_text), (4 bytes).
+    Removing usb_pwr.o(.revsh_text), (4 bytes).
+    Removing usb_pwr.o(.rrx_text), (6 bytes).
+    Removing usb_pwr.o(i.PowerOff), (24 bytes).
+    Removing usb_scsi.o(.rev16_text), (4 bytes).
+    Removing usb_scsi.o(.revsh_text), (4 bytes).
+    Removing usb_scsi.o(.rrx_text), (6 bytes).
+    Removing usb_scsi.o(i.SCSI_Valid_Cmd), (56 bytes).
+    Removing mass_mal.o(.rev16_text), (4 bytes).
+    Removing mass_mal.o(.revsh_text), (4 bytes).
+    Removing mass_mal.o(.rrx_text), (6 bytes).
+    Removing memory.o(.rev16_text), (4 bytes).
+    Removing memory.o(.revsh_text), (4 bytes).
+    Removing memory.o(.rrx_text), (6 bytes).
+    Removing scsi_data.o(.rev16_text), (4 bytes).
+    Removing scsi_data.o(.revsh_text), (4 bytes).
+    Removing scsi_data.o(.rrx_text), (6 bytes).
+    Removing fat16.o(.rev16_text), (4 bytes).
+    Removing fat16.o(.revsh_text), (4 bytes).
+    Removing fat16.o(.rrx_text), (6 bytes).
+    Removing hex.o(i.hex_ascii2byte), (56 bytes).
+    Removing hex.o(i.hex_findobject), (568 bytes).
+    Removing hex.o(i.hex_getdata), (46 bytes).
+    Removing hex.o(i.hex_resetobject), (6 bytes).
+    Removing hex.o(.constdata), (23 bytes).
+
+287 unused section(s) (total 27868 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/../cmprslib/zerorunl2.c          0x00000000   Number         0  __dczerorl2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/string/memcmp.c         0x00000000   Number         0  memcmp.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpyb.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpya.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/string/strlen.c         0x00000000   Number         0  strlen.o ABSOLUTE
+    ..\USB\src\FAT16.c                       0x00000000   Number         0  fat16.o ABSOLUTE
+    ..\USB\src\hex.c                         0x00000000   Number         0  hex.o ABSOLUTE
+    ..\USB\src\hw_config.c                   0x00000000   Number         0  hw_config.o ABSOLUTE
+    ..\USB\src\mass_mal.c                    0x00000000   Number         0  mass_mal.o ABSOLUTE
+    ..\USB\src\memory.c                      0x00000000   Number         0  memory.o ABSOLUTE
+    ..\USB\src\scsi_data.c                   0x00000000   Number         0  scsi_data.o ABSOLUTE
+    ..\USB\src\usb_bot.c                     0x00000000   Number         0  usb_bot.o ABSOLUTE
+    ..\USB\src\usb_desc.c                    0x00000000   Number         0  usb_desc.o ABSOLUTE
+    ..\USB\src\usb_istr.c                    0x00000000   Number         0  usb_istr.o ABSOLUTE
+    ..\USB\src\usb_prop.c                    0x00000000   Number         0  usb_prop.o ABSOLUTE
+    ..\USB\src\usb_pwr.c                     0x00000000   Number         0  usb_pwr.o ABSOLUTE
+    ..\USB\src\usb_scsi.c                    0x00000000   Number         0  usb_scsi.o ABSOLUTE
+    ..\User\src\delay.c                      0x00000000   Number         0  delay.o ABSOLUTE
+    ..\User\src\main.c                       0x00000000   Number         0  main.o ABSOLUTE
+    ..\User\src\oled.c                       0x00000000   Number         0  oled.o ABSOLUTE
+    ..\User\src\spi.c                        0x00000000   Number         0  spi.o ABSOLUTE
+    ..\\USB\\src\\FAT16.c                    0x00000000   Number         0  fat16.o ABSOLUTE
+    ..\\USB\\src\\hw_config.c                0x00000000   Number         0  hw_config.o ABSOLUTE
+    ..\\USB\\src\\mass_mal.c                 0x00000000   Number         0  mass_mal.o ABSOLUTE
+    ..\\USB\\src\\memory.c                   0x00000000   Number         0  memory.o ABSOLUTE
+    ..\\USB\\src\\scsi_data.c                0x00000000   Number         0  scsi_data.o ABSOLUTE
+    ..\\USB\\src\\usb_bot.c                  0x00000000   Number         0  usb_bot.o ABSOLUTE
+    ..\\USB\\src\\usb_desc.c                 0x00000000   Number         0  usb_desc.o ABSOLUTE
+    ..\\USB\\src\\usb_istr.c                 0x00000000   Number         0  usb_istr.o ABSOLUTE
+    ..\\USB\\src\\usb_prop.c                 0x00000000   Number         0  usb_prop.o ABSOLUTE
+    ..\\USB\\src\\usb_pwr.c                  0x00000000   Number         0  usb_pwr.o ABSOLUTE
+    ..\\USB\\src\\usb_scsi.c                 0x00000000   Number         0  usb_scsi.o ABSOLUTE
+    ..\\User\\src\\delay.c                   0x00000000   Number         0  delay.o ABSOLUTE
+    ..\\User\\src\\main.c                    0x00000000   Number         0  main.o ABSOLUTE
+    ..\\User\\src\\oled.c                    0x00000000   Number         0  oled.o ABSOLUTE
+    ..\\User\\src\\spi.c                     0x00000000   Number         0  spi.o ABSOLUTE
+    ..\\firmware\\CMSIS\\device\\system_n32l40x.c 0x00000000   Number         0  system_n32l40x.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\misc.c 0x00000000   Number         0  misc.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\n32l40x_exti.c 0x00000000   Number         0  n32l40x_exti.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\n32l40x_flash.c 0x00000000   Number         0  n32l40x_flash.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\n32l40x_gpio.c 0x00000000   Number         0  n32l40x_gpio.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\n32l40x_rcc.c 0x00000000   Number         0  n32l40x_rcc.o ABSOLUTE
+    ..\\firmware\\n32l40x_std_periph_driver\\src\\n32l40x_spi.c 0x00000000   Number         0  n32l40x_spi.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_core.c 0x00000000   Number         0  usb_core.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_init.c 0x00000000   Number         0  usb_init.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_int.c 0x00000000   Number         0  usb_int.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_mem.c 0x00000000   Number         0  usb_mem.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_regs.c 0x00000000   Number         0  usb_regs.o ABSOLUTE
+    ..\\firmware\\n32l40x_usbfs_driver\\src\\usb_sil.c 0x00000000   Number         0  usb_sil.o ABSOLUTE
+    ..\firmware\CMSIS\device\startup\startup_n32l40x.s 0x00000000   Number         0  startup_n32l40x.o ABSOLUTE
+    ..\firmware\CMSIS\device\system_n32l40x.c 0x00000000   Number         0  system_n32l40x.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\misc.c 0x00000000   Number         0  misc.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\n32l40x_exti.c 0x00000000   Number         0  n32l40x_exti.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\n32l40x_flash.c 0x00000000   Number         0  n32l40x_flash.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\n32l40x_gpio.c 0x00000000   Number         0  n32l40x_gpio.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\n32l40x_rcc.c 0x00000000   Number         0  n32l40x_rcc.o ABSOLUTE
+    ..\firmware\n32l40x_std_periph_driver\src\n32l40x_spi.c 0x00000000   Number         0  n32l40x_spi.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_core.c 0x00000000   Number         0  usb_core.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_init.c 0x00000000   Number         0  usb_init.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_int.c 0x00000000   Number         0  usb_int.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_mem.c 0x00000000   Number         0  usb_mem.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_regs.c 0x00000000   Number         0  usb_regs.o ABSOLUTE
+    ..\firmware\n32l40x_usbfs_driver\src\usb_sil.c 0x00000000   Number         0  usb_sil.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    n32l40x_it.c                             0x00000000   Number         0  n32l40x_it.o ABSOLUTE
+    n32l40x_it.c                             0x00000000   Number         0  n32l40x_it.o ABSOLUTE
+    RESET                                    0x08000000   Section      328  startup_n32l40x.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000148   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000148   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x0800014c   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000150   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000150   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000150   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000E                 0x08000158   Section        4  entry12b.o(.ARM.Collect$$$$0000000E)
+    .ARM.Collect$$$$0000000F                 0x0800015c   Section        0  entry10a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00000011                 0x0800015c   Section        0  entry11a.o(.ARM.Collect$$$$00000011)
+    .ARM.Collect$$$$00002712                 0x0800015c   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x0800015c   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x08000160   Section       36  startup_n32l40x.o(.text)
+    $v0                                      0x08000160   Number         0  startup_n32l40x.o(.text)
+    .text                                    0x08000184   Section        0  memcpya.o(.text)
+    .text                                    0x080001a8   Section        0  memseta.o(.text)
+    .text                                    0x080001cc   Section        0  strlen.o(.text)
+    .text                                    0x080001da   Section        0  memcmp.o(.text)
+    .text                                    0x080001f4   Section       36  init.o(.text)
+    .text                                    0x08000218   Section        0  __dczerorl2.o(.text)
+    i.BL_Init                                0x08000270   Section        0  main.o(i.BL_Init)
+    i.Bot_Abort                              0x080002a8   Section        0  usb_bot.o(i.Bot_Abort)
+    i.BusFault_Handler                       0x080002e8   Section        0  n32l40x_it.o(i.BusFault_Handler)
+    i.CBW_Decode                             0x080002ec   Section        0  usb_bot.o(i.CBW_Decode)
+    i.ConfigMRVoltage1V                      0x08000540   Section        0  system_n32l40x.o(i.ConfigMRVoltage1V)
+    i.DataStageIn                            0x080005a0   Section        0  usb_core.o(i.DataStageIn)
+    DataStageIn                              0x080005a1   Thumb Code   156  usb_core.o(i.DataStageIn)
+    i.DataStageOut                           0x08000654   Section        0  usb_core.o(i.DataStageOut)
+    DataStageOut                             0x08000655   Thumb Code   140  usb_core.o(i.DataStageOut)
+    i.Data_Setup0                            0x080006f4   Section        0  usb_core.o(i.Data_Setup0)
+    Data_Setup0                              0x080006f5   Thumb Code   402  usb_core.o(i.Data_Setup0)
+    i.DebugMon_Handler                       0x080008ac   Section        0  n32l40x_it.o(i.DebugMon_Handler)
+    i.EP1_IN_Callback                        0x080008ae   Section        0  hw_config.o(i.EP1_IN_Callback)
+    i.EP2_OUT_Callback                       0x080008b2   Section        0  hw_config.o(i.EP2_OUT_Callback)
+    i.EXTI_ClrITPendBit                      0x080008b8   Section        0  n32l40x_exti.o(i.EXTI_ClrITPendBit)
+    i.EXTI_InitPeripheral                    0x0800092c   Section        0  n32l40x_exti.o(i.EXTI_InitPeripheral)
+    i.EventDispatch                          0x08000ae8   Section        0  main.o(i.EventDispatch)
+    i.FATReadLBA                             0x08000be4   Section        0  fat16.o(i.FATReadLBA)
+    i.FATSetStatusFileName                   0x08000ca8   Section        0  fat16.o(i.FATSetStatusFileName)
+    i.FATWriteLBA                            0x08000ce0   Section        0  fat16.o(i.FATWriteLBA)
+    i.FAT_DataSectorWriteRequest             0x08000d1c   Section        0  fat16.o(i.FAT_DataSectorWriteRequest)
+    i.FAT_RootDirWriteRequest                0x08000f04   Section        0  fat16.o(i.FAT_RootDirWriteRequest)
+    i.FLASH_ClearFlag                        0x08000f48   Section        0  n32l40x_flash.o(i.FLASH_ClearFlag)
+    i.FLASH_ClockInit                        0x08000fcc   Section        0  n32l40x_flash.o(i.FLASH_ClockInit)
+    i.FLASH_EraseOnePage                     0x08001014   Section        0  n32l40x_flash.o(i.FLASH_EraseOnePage)
+    i.FLASH_GetSTS                           0x080010cc   Section        0  n32l40x_flash.o(i.FLASH_GetSTS)
+    i.FLASH_Lock                             0x08001108   Section        0  n32l40x_flash.o(i.FLASH_Lock)
+    i.FLASH_ProgramWord                      0x08001118   Section        0  n32l40x_flash.o(i.FLASH_ProgramWord)
+    i.FLASH_Unlock                           0x080011d4   Section        0  n32l40x_flash.o(i.FLASH_Unlock)
+    i.FLASH_WaitForLastOpt                   0x080011ec   Section        0  n32l40x_flash.o(i.FLASH_WaitForLastOpt)
+    i.GPIO_InitPeripheral                    0x0800120c   Section        0  n32l40x_gpio.o(i.GPIO_InitPeripheral)
+    i.GPIO_ReadInputDataBit                  0x080015f0   Section        0  n32l40x_gpio.o(i.GPIO_ReadInputDataBit)
+    i.GPIO_ResetBits                         0x08001704   Section        0  n32l40x_gpio.o(i.GPIO_ResetBits)
+    i.GPIO_SetBits                           0x080017bc   Section        0  n32l40x_gpio.o(i.GPIO_SetBits)
+    i.Get_Max_Lun                            0x08001874   Section        0  usb_prop.o(i.Get_Max_Lun)
+    i.HardFault_Handler                      0x08001890   Section        0  n32l40x_it.o(i.HardFault_Handler)
+    i.Jump_To_App                            0x08001894   Section        0  mass_mal.o(i.Jump_To_App)
+    i.MAL_Config                             0x080018bc   Section        0  hw_config.o(i.MAL_Config)
+    i.MAL_GetStatus                          0x080018c4   Section        0  mass_mal.o(i.MAL_GetStatus)
+    i.MAL_Init                               0x080018ec   Section        0  mass_mal.o(i.MAL_Init)
+    i.MAL_Read                               0x080018f8   Section        0  mass_mal.o(i.MAL_Read)
+    i.MAL_Write                              0x0800192c   Section        0  mass_mal.o(i.MAL_Write)
+    i.MASS_Data_Setup                        0x0800194c   Section        0  usb_prop.o(i.MASS_Data_Setup)
+    i.MASS_GetConfigDescriptor               0x0800198c   Section        0  usb_prop.o(i.MASS_GetConfigDescriptor)
+    i.MASS_GetDeviceDescriptor               0x08001998   Section        0  usb_prop.o(i.MASS_GetDeviceDescriptor)
+    i.MASS_GetStringDescriptor               0x080019a4   Section        0  usb_prop.o(i.MASS_GetStringDescriptor)
+    i.MASS_Get_Interface_Setting             0x080019c4   Section        0  usb_prop.o(i.MASS_Get_Interface_Setting)
+    i.MASS_NoData_Setup                      0x080019d8   Section        0  usb_prop.o(i.MASS_NoData_Setup)
+    i.MASS_Reset                             0x08001a28   Section        0  usb_prop.o(i.MASS_Reset)
+    i.MASS_Status_In                         0x08001afc   Section        0  usb_prop.o(i.MASS_Status_In)
+    i.MASS_Status_Out                        0x08001afe   Section        0  usb_prop.o(i.MASS_Status_Out)
+    i.MASS_init                              0x08001b00   Section        0  usb_prop.o(i.MASS_init)
+    i.Mass_Storage_ClearFeature              0x08001b38   Section        0  usb_prop.o(i.Mass_Storage_ClearFeature)
+    i.Mass_Storage_In                        0x08001b54   Section        0  usb_bot.o(i.Mass_Storage_In)
+    i.Mass_Storage_Out                       0x08001bc8   Section        0  usb_bot.o(i.Mass_Storage_Out)
+    i.Mass_Storage_SetConfiguration          0x08001c40   Section        0  usb_prop.o(i.Mass_Storage_SetConfiguration)
+    i.Mass_Storage_SetDeviceAddress          0x08001c74   Section        0  usb_prop.o(i.Mass_Storage_SetDeviceAddress)
+    i.MemManage_Handler                      0x08001c80   Section        0  n32l40x_it.o(i.MemManage_Handler)
+    i.NMI_Handler                            0x08001c82   Section        0  n32l40x_it.o(i.NMI_Handler)
+    i.NVIC_Init                              0x08001c84   Section        0  misc.o(i.NVIC_Init)
+    i.NVIC_PriorityGroupConfig               0x08001d98   Section        0  misc.o(i.NVIC_PriorityGroupConfig)
+    i.NoData_Setup0                          0x08001e38   Section        0  usb_core.o(i.NoData_Setup0)
+    NoData_Setup0                            0x08001e39   Thumb Code   204  usb_core.o(i.NoData_Setup0)
+    i.PowerOn                                0x08001f18   Section        0  usb_pwr.o(i.PowerOn)
+    i.RCC_ConfigPll                          0x08001f3c   Section        0  n32l40x_rcc.o(i.RCC_ConfigPll)
+    i.RCC_ConfigUsbClk                       0x08002138   Section        0  n32l40x_rcc.o(i.RCC_ConfigUsbClk)
+    i.RCC_DeInit                             0x080021c4   Section        0  n32l40x_rcc.o(i.RCC_DeInit)
+    i.RCC_EnableAPB1PeriphClk                0x08002218   Section        0  n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk)
+    i.RCC_EnableAPB2PeriphClk                0x080022d8   Section        0  n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk)
+    i.Read_Memory                            0x08002398   Section        0  memory.o(i.Read_Memory)
+    i.Resume                                 0x08002450   Section        0  usb_pwr.o(i.Resume)
+    i.Resume_Init                            0x080024e8   Section        0  usb_pwr.o(i.Resume_Init)
+    i.SCSI_Address_Management                0x08002500   Section        0  usb_scsi.o(i.SCSI_Address_Management)
+    i.SCSI_Format_Cmd                        0x08002580   Section        0  usb_scsi.o(i.SCSI_Format_Cmd)
+    i.SCSI_Inquiry_Cmd                       0x080025b0   Section        0  usb_scsi.o(i.SCSI_Inquiry_Cmd)
+    i.SCSI_Invalid_Cmd                       0x080025e4   Section        0  usb_scsi.o(i.SCSI_Invalid_Cmd)
+    i.SCSI_ModeSense10_Cmd                   0x08002624   Section        0  usb_scsi.o(i.SCSI_ModeSense10_Cmd)
+    i.SCSI_ModeSense6_Cmd                    0x08002630   Section        0  usb_scsi.o(i.SCSI_ModeSense6_Cmd)
+    i.SCSI_Read10_Cmd                        0x0800263c   Section        0  usb_scsi.o(i.SCSI_Read10_Cmd)
+    i.SCSI_ReadCapacity10_Cmd                0x080026b4   Section        0  usb_scsi.o(i.SCSI_ReadCapacity10_Cmd)
+    i.SCSI_ReadFormatCapacity_Cmd            0x08002728   Section        0  usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd)
+    i.SCSI_RequestSense_Cmd                  0x08002794   Section        0  usb_scsi.o(i.SCSI_RequestSense_Cmd)
+    i.SCSI_Start_Stop_Unit_Cmd               0x080027ac   Section        0  usb_scsi.o(i.SCSI_Start_Stop_Unit_Cmd)
+    i.SCSI_TestUnitReady_Cmd                 0x080027b4   Section        0  usb_scsi.o(i.SCSI_TestUnitReady_Cmd)
+    i.SCSI_Verify10_Cmd                      0x080027ec   Section        0  usb_scsi.o(i.SCSI_Verify10_Cmd)
+    i.SCSI_Write10_Cmd                       0x08002828   Section        0  usb_scsi.o(i.SCSI_Write10_Cmd)
+    i.SPI_WriteData                          0x08002890   Section        0  oled.o(i.SPI_WriteData)
+    i.SVC_Handler                            0x080028d0   Section        0  n32l40x_it.o(i.SVC_Handler)
+    i.SetEPRxStatus                          0x080028d4   Section        0  usb_regs.o(i.SetEPRxStatus)
+    i.SetEPTxStatus                          0x08002904   Section        0  usb_regs.o(i.SetEPTxStatus)
+    i.SetSysClock                            0x08002934   Section        0  system_n32l40x.o(i.SetSysClock)
+    SetSysClock                              0x08002935   Thumb Code   166  system_n32l40x.o(i.SetSysClock)
+    i.Set_CSW                                0x080029f0   Section        0  usb_bot.o(i.Set_CSW)
+    i.Set_Scsi_Sense_Data                    0x08002a30   Section        0  usb_scsi.o(i.Set_Scsi_Sense_Data)
+    i.Set_System                             0x08002a3c   Section        0  hw_config.o(i.Set_System)
+    i.Set_USBClock                           0x08002ab8   Section        0  hw_config.o(i.Set_USBClock)
+    i.Standard_ClearFeature                  0x08002af4   Section        0  usb_core.o(i.Standard_ClearFeature)
+    i.Standard_GetConfiguration              0x08002c04   Section        0  usb_core.o(i.Standard_GetConfiguration)
+    i.Standard_GetDescriptorData             0x08002c2c   Section        0  usb_core.o(i.Standard_GetDescriptorData)
+    i.Standard_GetInterface                  0x08002c4c   Section        0  usb_core.o(i.Standard_GetInterface)
+    i.Standard_GetStatus                     0x08002c74   Section        0  usb_core.o(i.Standard_GetStatus)
+    i.Standard_SetConfiguration              0x08002d30   Section        0  usb_core.o(i.Standard_SetConfiguration)
+    i.Standard_SetDeviceFeature              0x08002d68   Section        0  usb_core.o(i.Standard_SetDeviceFeature)
+    i.Standard_SetEndPointFeature            0x08002d8c   Section        0  usb_core.o(i.Standard_SetEndPointFeature)
+    i.Standard_SetInterface                  0x08002e20   Section        0  usb_core.o(i.Standard_SetInterface)
+    i.Suspend                                0x08002e6c   Section        0  usb_pwr.o(i.Suspend)
+    i.SysTick_CLKSourceConfig                0x08002efc   Section        0  misc.o(i.SysTick_CLKSourceConfig)
+    i.SysTick_Handler                        0x08002f90   Section        0  n32l40x_it.o(i.SysTick_Handler)
+    i.SystemInit                             0x08002f94   Section        0  system_n32l40x.o(i.SystemInit)
+    i.System_Reset                           0x0800304c   Section        0  main.o(i.System_Reset)
+    i.Transfer_Data_Request                  0x08003070   Section        0  usb_bot.o(i.Transfer_Data_Request)
+    i.USBWakeUp_IRQHandler                   0x080030a4   Section        0  n32l40x_it.o(i.USBWakeUp_IRQHandler)
+    i.USB_ByteSwap                           0x080030ac   Section        0  usb_regs.o(i.USB_ByteSwap)
+    i.USB_ClrDattogRx                        0x080030b8   Section        0  usb_regs.o(i.USB_ClrDattogRx)
+    i.USB_ClrDattogTx                        0x080030e0   Section        0  usb_regs.o(i.USB_ClrDattogTx)
+    i.USB_ClrStsOut                          0x08003108   Section        0  usb_regs.o(i.USB_ClrStsOut)
+    i.USB_Config                             0x08003128   Section        0  hw_config.o(i.USB_Config)
+    i.USB_CopyPMAToUserBuf                   0x0800314c   Section        0  usb_mem.o(i.USB_CopyPMAToUserBuf)
+    i.USB_CopyUserToPMABuf                   0x08003178   Section        0  usb_mem.o(i.USB_CopyUserToPMABuf)
+    i.USB_CorrectTransferLp                  0x080031ac   Section        0  usb_int.o(i.USB_CorrectTransferLp)
+    i.USB_GetEpRxAddr                        0x08003360   Section        0  usb_regs.o(i.USB_GetEpRxAddr)
+    i.USB_GetEpRxCnt                         0x08003380   Section        0  usb_regs.o(i.USB_GetEpRxCnt)
+    i.USB_GetEpRxSts                         0x080033a0   Section        0  usb_regs.o(i.USB_GetEpRxSts)
+    i.USB_GetEpTxAddr                        0x080033b8   Section        0  usb_regs.o(i.USB_GetEpTxAddr)
+    i.USB_Init                               0x080033d4   Section        0  usb_init.o(i.USB_Init)
+    i.USB_Interrupts_Config                  0x0800340c   Section        0  hw_config.o(i.USB_Interrupts_Config)
+    i.USB_Istr                               0x08003468   Section        0  usb_istr.o(i.USB_Istr)
+    i.USB_LP_IRQHandler                      0x080035c4   Section        0  n32l40x_it.o(i.USB_LP_IRQHandler)
+    i.USB_ProcessIn0                         0x080035c8   Section        0  usb_core.o(i.USB_ProcessIn0)
+    i.USB_ProcessNop                         0x08003628   Section        0  usb_core.o(i.USB_ProcessNop)
+    i.USB_ProcessOut0                        0x0800362c   Section        0  usb_core.o(i.USB_ProcessOut0)
+    i.USB_ProcessPost0                       0x08003678   Section        0  usb_core.o(i.USB_ProcessPost0)
+    i.USB_ProcessSetup0                      0x080036b8   Section        0  usb_core.o(i.USB_ProcessSetup0)
+    i.USB_SetBuftab                          0x08003740   Section        0  usb_regs.o(i.USB_SetBuftab)
+    i.USB_SetDeviceAddress                   0x08003750   Section        0  usb_core.o(i.USB_SetDeviceAddress)
+    i.USB_SetEpRxAddr                        0x08003798   Section        0  usb_regs.o(i.USB_SetEpRxAddr)
+    i.USB_SetEpRxCnt                         0x080037b8   Section        0  usb_regs.o(i.USB_SetEpRxCnt)
+    i.USB_SetEpRxValid                       0x080037fc   Section        0  usb_regs.o(i.USB_SetEpRxValid)
+    i.USB_SetEpTxAddr                        0x08003824   Section        0  usb_regs.o(i.USB_SetEpTxAddr)
+    i.USB_SetEpTxCnt                         0x08003844   Section        0  usb_regs.o(i.USB_SetEpTxCnt)
+    i.USB_SetEpType                          0x08003860   Section        0  usb_regs.o(i.USB_SetEpType)
+    i.USB_SilRead                            0x0800387c   Section        0  usb_sil.o(i.USB_SilRead)
+    i.USB_SilWrite                           0x080038a0   Section        0  usb_sil.o(i.USB_SilWrite)
+    i.USB_XtallessIni                        0x080038c8   Section        0  main.o(i.USB_XtallessIni)
+    i.UsageFault_Handler                     0x08003988   Section        0  n32l40x_it.o(i.UsageFault_Handler)
+    i.Write_Memory                           0x0800398c   Section        0  memory.o(i.Write_Memory)
+    i.__scatterload_copy                     0x08003a6c   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08003a7a   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08003a7c   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i.assert_failed                          0x08003a8a   Section        0  main.o(i.assert_failed)
+    i.delayInit                              0x08003a8c   Section        0  delay.o(i.delayInit)
+    i.delayMs                                0x08003ac8   Section        0  delay.o(i.delayMs)
+    i.fat16_memory_cmp                       0x08003afc   Section        0  fat16.o(i.fat16_memory_cmp)
+    i.fat16_string_length                    0x08003b18   Section        0  fat16.o(i.fat16_string_length)
+    i.gpioInit                               0x08003b28   Section        0  main.o(i.gpioInit)
+    i.hex_newobject                          0x08003bc4   Section        0  hex.o(i.hex_newobject)
+    i.main                                   0x08003bcc   Section        0  main.o(i.main)
+    i.oledClear                              0x08003ea8   Section        0  oled.o(i.oledClear)
+    i.oledDrawChar168                        0x08003ef0   Section        0  oled.o(i.oledDrawChar168)
+    i.oledDrawChinese1616                    0x08003f80   Section        0  oled.o(i.oledDrawChinese1616)
+    i.oledDrawString                         0x08004024   Section        0  oled.o(i.oledDrawString)
+    i.oledWriteCommand                       0x08004098   Section        0  oled.o(i.oledWriteCommand)
+    i.oledWriteData                          0x080040c4   Section        0  oled.o(i.oledWriteData)
+    i.oledWriteData16Bit                     0x080040f0   Section        0  oled.o(i.oledWriteData16Bit)
+    i.readFlashManyData                      0x08004124   Section        0  mass_mal.o(i.readFlashManyData)
+    i.readFlashOneData                       0x08004142   Section        0  mass_mal.o(i.readFlashOneData)
+    i.setDisplayArea                         0x08004148   Section        0  oled.o(i.setDisplayArea)
+    i.writeFlashData                         0x080041ac   Section        0  mass_mal.o(i.writeFlashData)
+    i.writeFlashNotCheck                     0x0800421a   Section        0  mass_mal.o(i.writeFlashNotCheck)
+    .constdata                               0x0800424c   Section        4  main.o(.constdata)
+    .constdata                               0x08004250   Section     1497  oled.o(.constdata)
+    .constdata                               0x08004829   Section       18  usb_desc.o(.constdata)
+    .constdata                               0x0800483b   Section       32  usb_desc.o(.constdata)
+    .constdata                               0x0800485b   Section        4  usb_desc.o(.constdata)
+    .constdata                               0x0800485f   Section       38  usb_desc.o(.constdata)
+    .constdata                               0x08004885   Section       38  usb_desc.o(.constdata)
+    .constdata                               0x080048ab   Section       26  usb_desc.o(.constdata)
+    .constdata                               0x080048c5   Section      113  fat16.o(.constdata)
+    .conststring                             0x08004938   Section      148  misc.o(.conststring)
+    .data                                    0x20000000   Section        4  system_n32l40x.o(.data)
+    .data                                    0x20000004   Section       16  main.o(.data)
+    .data                                    0x20000014   Section        2  oled.o(.data)
+    .data                                    0x20000016   Section        4  delay.o(.data)
+    fac_us                                   0x20000016   Data           1  delay.o(.data)
+    fac_ms                                   0x20000018   Data           2  delay.o(.data)
+    .data                                    0x2000001a   Section        4  usb_core.o(.data)
+    .data                                    0x2000001e   Section        1  usb_init.o(.data)
+    .data                                    0x20000020   Section       12  usb_init.o(.data)
+    .data                                    0x2000002c   Section        2  usb_init.o(.data)
+    .data                                    0x2000002e   Section        4  usb_int.o(.data)
+    .data                                    0x20000034   Section        8  usb_mem.o(.data)
+    .data                                    0x2000003c   Section       12  usb_bot.o(.data)
+    .data                                    0x20000048   Section       26  usb_desc.o(.data)
+    .data                                    0x20000064   Section       12  usb_istr.o(.data)
+    .data                                    0x20000070   Section       28  usb_istr.o(.data)
+    .data                                    0x2000008c   Section       28  usb_istr.o(.data)
+    .data                                    0x200000a8   Section        2  usb_prop.o(.data)
+    .data                                    0x200000ac   Section      104  usb_prop.o(.data)
+    .data                                    0x20000114   Section       36  usb_prop.o(.data)
+    .data                                    0x20000138   Section        4  usb_pwr.o(.data)
+    .data                                    0x2000013c   Section        1  usb_pwr.o(.data)
+    .data                                    0x20000140   Section        8  usb_pwr.o(.data)
+    .data                                    0x20000148   Section        4  mass_mal.o(.data)
+    .data                                    0x2000014c   Section       32  mass_mal.o(.data)
+    .data                                    0x2000016c   Section       36  memory.o(.data)
+    Offset                                   0x20000178   Data           4  memory.o(.data)
+    Length                                   0x2000017c   Data           4  memory.o(.data)
+    W_Offset                                 0x20000180   Data           4  memory.o(.data)
+    W_Length                                 0x20000184   Data           4  memory.o(.data)
+    .data                                    0x20000190   Section        5  scsi_data.o(.data)
+    .data                                    0x20000195   Section       36  scsi_data.o(.data)
+    .data                                    0x200001b9   Section       36  scsi_data.o(.data)
+    .data                                    0x200001dd   Section        4  scsi_data.o(.data)
+    .data                                    0x200001e1   Section        8  scsi_data.o(.data)
+    .data                                    0x200001e9   Section       18  scsi_data.o(.data)
+    .data                                    0x200001fb   Section        8  scsi_data.o(.data)
+    .data                                    0x20000203   Section       12  scsi_data.o(.data)
+    .data                                    0x20000210   Section       31  fat16.o(.data)
+    firstRun                                 0x20000211   Data           1  fat16.o(.data)
+    pageSize                                 0x20000212   Data           2  fat16.o(.data)
+    flashSize                                0x20000214   Data           2  fat16.o(.data)
+    freeSize                                 0x20000216   Data           2  fat16.o(.data)
+    dataTimes                                0x20000218   Data           2  fat16.o(.data)
+    flashEndAddr                             0x2000021c   Data           4  fat16.o(.data)
+    mHex                                     0x20000220   Data           4  fat16.o(.data)
+    .bss                                     0x20000230   Section       14  oled.o(.bss)
+    .bss                                     0x20000240   Section       28  usb_init.o(.bss)
+    .bss                                     0x2000025c   Section      112  usb_bot.o(.bss)
+    .bss                                     0x200002cc   Section       32  usb_pwr.o(.bss)
+    .bss                                     0x200002ec   Section     2048  memory.o(.bss)
+    .bss                                     0x20000aec   Section       32  fat16.o(.bss)
+    .bss                                     0x20000b0c   Section      214  hex.o(.bss)
+    HexObj                                   0x20000b0c   Data         214  hex.o(.bss)
+    STACK                                    0x20000be8   Section     5376  startup_n32l40x.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPi3$EXTD16$VFPS$VFMA$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    __arm_fini_                               - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x00000148   Number         0  startup_n32l40x.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  startup_n32l40x.o(RESET)
+    __Vectors_End                            0x08000148   Data           0  startup_n32l40x.o(RESET)
+    __main                                   0x08000149   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000149   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x0800014d   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000151   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000151   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000151   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000151   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_lib_shutdown_fini                   0x08000159   Thumb Code     0  entry12b.o(.ARM.Collect$$$$0000000E)
+    __rt_final_cpp                           0x0800015d   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000F)
+    __rt_final_exit                          0x0800015d   Thumb Code     0  entry11a.o(.ARM.Collect$$$$00000011)
+    Reset_Handler                            0x08000161   Thumb Code     8  startup_n32l40x.o(.text)
+    PendSV_Handler                           0x08000177   Thumb Code     2  startup_n32l40x.o(.text)
+    ADC_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    CAN_RX0_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    CAN_RX1_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    CAN_SCE_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    CAN_TX_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    COMP_1_2_IRQHandler                      0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel1_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel2_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel3_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel4_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel5_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel6_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel7_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    DMA_Channel8_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI0_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI15_10_IRQHandler                     0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI1_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI2_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI3_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI4_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    EXTI9_5_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    FLASH_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    I2C1_ER_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    I2C1_EV_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    I2C2_ER_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    I2C2_EV_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    LCD_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    LPTIM_WKUP_IRQHandler                    0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    LPUART_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    LPUART_WKUP_IRQHandler                   0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    MMU_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    PVD_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    RAMC_PERR_IRQHandler                     0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    RCC_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    RTCAlarm_IRQHandler                      0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    RTC_WKUP_IRQHandler                      0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    SAC_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    SPI1_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    SPI2_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TAMPER_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM1_BRK_IRQHandler                      0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM1_CC_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM1_TRG_COM_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM1_UP_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM2_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM3_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM4_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM5_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM6_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM7_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM8_BRK_IRQHandler                      0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM8_CC_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM8_TRG_COM_IRQHandler                  0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM8_UP_IRQHandler                       0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TIM9_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    TSC_IRQHandler                           0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    UART4_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    UART5_IRQHandler                         0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    UCDR_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    USART1_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    USART2_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    USART3_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    USB_HP_IRQHandler                        0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    WWDG_IRQHandler                          0x0800017b   Thumb Code     0  startup_n32l40x.o(.text)
+    __aeabi_memcpy                           0x08000185   Thumb Code    36  memcpya.o(.text)
+    __aeabi_memcpy4                          0x08000185   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memcpy8                          0x08000185   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memset                           0x080001a9   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x080001a9   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x080001a9   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x080001b7   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x080001b7   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x080001b7   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080001bb   Thumb Code    18  memseta.o(.text)
+    strlen                                   0x080001cd   Thumb Code    14  strlen.o(.text)
+    memcmp                                   0x080001db   Thumb Code    26  memcmp.o(.text)
+    __scatterload                            0x080001f5   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x080001f5   Thumb Code     0  init.o(.text)
+    __decompress                             0x08000219   Thumb Code     0  __dczerorl2.o(.text)
+    __decompress1                            0x08000219   Thumb Code    86  __dczerorl2.o(.text)
+    BL_Init                                  0x08000271   Thumb Code    50  main.o(i.BL_Init)
+    Bot_Abort                                0x080002a9   Thumb Code    64  usb_bot.o(i.Bot_Abort)
+    BusFault_Handler                         0x080002e9   Thumb Code     2  n32l40x_it.o(i.BusFault_Handler)
+    CBW_Decode                               0x080002ed   Thumb Code   580  usb_bot.o(i.CBW_Decode)
+    ConfigMRVoltage1V                        0x08000541   Thumb Code    86  system_n32l40x.o(i.ConfigMRVoltage1V)
+    DebugMon_Handler                         0x080008ad   Thumb Code     2  n32l40x_it.o(i.DebugMon_Handler)
+    EP1_IN_Callback                          0x080008af   Thumb Code     4  hw_config.o(i.EP1_IN_Callback)
+    EP2_OUT_Callback                         0x080008b3   Thumb Code     4  hw_config.o(i.EP2_OUT_Callback)
+    EXTI_ClrITPendBit                        0x080008b9   Thumb Code    28  n32l40x_exti.o(i.EXTI_ClrITPendBit)
+    EXTI_InitPeripheral                      0x0800092d   Thumb Code   192  n32l40x_exti.o(i.EXTI_InitPeripheral)
+    EventDispatch                            0x08000ae9   Thumb Code   184  main.o(i.EventDispatch)
+    FATReadLBA                               0x08000be5   Thumb Code   188  fat16.o(i.FATReadLBA)
+    FATSetStatusFileName                     0x08000ca9   Thumb Code    50  fat16.o(i.FATSetStatusFileName)
+    FATWriteLBA                              0x08000ce1   Thumb Code    54  fat16.o(i.FATWriteLBA)
+    FAT_DataSectorWriteRequest               0x08000d1d   Thumb Code   438  fat16.o(i.FAT_DataSectorWriteRequest)
+    FAT_RootDirWriteRequest                  0x08000f05   Thumb Code    64  fat16.o(i.FAT_RootDirWriteRequest)
+    FLASH_ClearFlag                          0x08000f49   Thumb Code    34  n32l40x_flash.o(i.FLASH_ClearFlag)
+    FLASH_ClockInit                          0x08000fcd   Thumb Code    66  n32l40x_flash.o(i.FLASH_ClockInit)
+    FLASH_EraseOnePage                       0x08001015   Thumb Code    84  n32l40x_flash.o(i.FLASH_EraseOnePage)
+    FLASH_GetSTS                             0x080010cd   Thumb Code    54  n32l40x_flash.o(i.FLASH_GetSTS)
+    FLASH_Lock                               0x08001109   Thumb Code    12  n32l40x_flash.o(i.FLASH_Lock)
+    FLASH_ProgramWord                        0x08001119   Thumb Code    90  n32l40x_flash.o(i.FLASH_ProgramWord)
+    FLASH_Unlock                             0x080011d5   Thumb Code    12  n32l40x_flash.o(i.FLASH_Unlock)
+    FLASH_WaitForLastOpt                     0x080011ed   Thumb Code    32  n32l40x_flash.o(i.FLASH_WaitForLastOpt)
+    GPIO_InitPeripheral                      0x0800120d   Thumb Code   594  n32l40x_gpio.o(i.GPIO_InitPeripheral)
+    GPIO_ReadInputDataBit                    0x080015f1   Thumb Code   148  n32l40x_gpio.o(i.GPIO_ReadInputDataBit)
+    GPIO_ResetBits                           0x08001705   Thumb Code    60  n32l40x_gpio.o(i.GPIO_ResetBits)
+    GPIO_SetBits                             0x080017bd   Thumb Code    60  n32l40x_gpio.o(i.GPIO_SetBits)
+    Get_Max_Lun                              0x08001875   Thumb Code    20  usb_prop.o(i.Get_Max_Lun)
+    HardFault_Handler                        0x08001891   Thumb Code     2  n32l40x_it.o(i.HardFault_Handler)
+    Jump_To_App                              0x08001895   Thumb Code    30  mass_mal.o(i.Jump_To_App)
+    MAL_Config                               0x080018bd   Thumb Code     6  hw_config.o(i.MAL_Config)
+    MAL_GetStatus                            0x080018c5   Thumb Code    36  mass_mal.o(i.MAL_GetStatus)
+    MAL_Init                                 0x080018ed   Thumb Code    10  mass_mal.o(i.MAL_Init)
+    MAL_Read                                 0x080018f9   Thumb Code    48  mass_mal.o(i.MAL_Read)
+    MAL_Write                                0x0800192d   Thumb Code    30  mass_mal.o(i.MAL_Write)
+    MASS_Data_Setup                          0x0800194d   Thumb Code    54  usb_prop.o(i.MASS_Data_Setup)
+    MASS_GetConfigDescriptor                 0x0800198d   Thumb Code     6  usb_prop.o(i.MASS_GetConfigDescriptor)
+    MASS_GetDeviceDescriptor                 0x08001999   Thumb Code     6  usb_prop.o(i.MASS_GetDeviceDescriptor)
+    MASS_GetStringDescriptor                 0x080019a5   Thumb Code    24  usb_prop.o(i.MASS_GetStringDescriptor)
+    MASS_Get_Interface_Setting               0x080019c5   Thumb Code    18  usb_prop.o(i.MASS_Get_Interface_Setting)
+    MASS_NoData_Setup                        0x080019d9   Thumb Code    62  usb_prop.o(i.MASS_NoData_Setup)
+    MASS_Reset                               0x08001a29   Thumb Code   178  usb_prop.o(i.MASS_Reset)
+    MASS_Status_In                           0x08001afd   Thumb Code     2  usb_prop.o(i.MASS_Status_In)
+    MASS_Status_Out                          0x08001aff   Thumb Code     2  usb_prop.o(i.MASS_Status_Out)
+    MASS_init                                0x08001b01   Thumb Code    38  usb_prop.o(i.MASS_init)
+    Mass_Storage_ClearFeature                0x08001b39   Thumb Code    18  usb_prop.o(i.Mass_Storage_ClearFeature)
+    Mass_Storage_In                          0x08001b55   Thumb Code   106  usb_bot.o(i.Mass_Storage_In)
+    Mass_Storage_Out                         0x08001bc9   Thumb Code   110  usb_bot.o(i.Mass_Storage_Out)
+    Mass_Storage_SetConfiguration            0x08001c41   Thumb Code    38  usb_prop.o(i.Mass_Storage_SetConfiguration)
+    Mass_Storage_SetDeviceAddress            0x08001c75   Thumb Code     8  usb_prop.o(i.Mass_Storage_SetDeviceAddress)
+    MemManage_Handler                        0x08001c81   Thumb Code     2  n32l40x_it.o(i.MemManage_Handler)
+    NMI_Handler                              0x08001c83   Thumb Code     2  n32l40x_it.o(i.NMI_Handler)
+    NVIC_Init                                0x08001c85   Thumb Code   150  misc.o(i.NVIC_Init)
+    NVIC_PriorityGroupConfig                 0x08001d99   Thumb Code    54  misc.o(i.NVIC_PriorityGroupConfig)
+    PowerOn                                  0x08001f19   Thumb Code    28  usb_pwr.o(i.PowerOn)
+    RCC_ConfigPll                            0x08001f3d   Thumb Code   300  n32l40x_rcc.o(i.RCC_ConfigPll)
+    RCC_ConfigUsbClk                         0x08002139   Thumb Code    42  n32l40x_rcc.o(i.RCC_ConfigUsbClk)
+    RCC_DeInit                               0x080021c5   Thumb Code    64  n32l40x_rcc.o(i.RCC_DeInit)
+    RCC_EnableAPB1PeriphClk                  0x08002219   Thumb Code    64  n32l40x_rcc.o(i.RCC_EnableAPB1PeriphClk)
+    RCC_EnableAPB2PeriphClk                  0x080022d9   Thumb Code    64  n32l40x_rcc.o(i.RCC_EnableAPB2PeriphClk)
+    Read_Memory                              0x08002399   Thumb Code   164  memory.o(i.Read_Memory)
+    Resume                                   0x08002451   Thumb Code   142  usb_pwr.o(i.Resume)
+    Resume_Init                              0x080024e9   Thumb Code    20  usb_pwr.o(i.Resume_Init)
+    SCSI_Address_Management                  0x08002501   Thumb Code   114  usb_scsi.o(i.SCSI_Address_Management)
+    SCSI_Format_Cmd                          0x08002581   Thumb Code    42  usb_scsi.o(i.SCSI_Format_Cmd)
+    SCSI_Inquiry_Cmd                         0x080025b1   Thumb Code    34  usb_scsi.o(i.SCSI_Inquiry_Cmd)
+    SCSI_Invalid_Cmd                         0x080025e5   Thumb Code    60  usb_scsi.o(i.SCSI_Invalid_Cmd)
+    SCSI_ModeSense10_Cmd                     0x08002625   Thumb Code     8  usb_scsi.o(i.SCSI_ModeSense10_Cmd)
+    SCSI_ModeSense6_Cmd                      0x08002631   Thumb Code     8  usb_scsi.o(i.SCSI_ModeSense6_Cmd)
+    SCSI_Read10_Cmd                          0x0800263d   Thumb Code   110  usb_scsi.o(i.SCSI_Read10_Cmd)
+    SCSI_ReadCapacity10_Cmd                  0x080026b5   Thumb Code    98  usb_scsi.o(i.SCSI_ReadCapacity10_Cmd)
+    SCSI_ReadFormatCapacity_Cmd              0x08002729   Thumb Code    92  usb_scsi.o(i.SCSI_ReadFormatCapacity_Cmd)
+    SCSI_RequestSense_Cmd                    0x08002795   Thumb Code    16  usb_scsi.o(i.SCSI_RequestSense_Cmd)
+    SCSI_Start_Stop_Unit_Cmd                 0x080027ad   Thumb Code     8  usb_scsi.o(i.SCSI_Start_Stop_Unit_Cmd)
+    SCSI_TestUnitReady_Cmd                   0x080027b5   Thumb Code    50  usb_scsi.o(i.SCSI_TestUnitReady_Cmd)
+    SCSI_Verify10_Cmd                        0x080027ed   Thumb Code    56  usb_scsi.o(i.SCSI_Verify10_Cmd)
+    SCSI_Write10_Cmd                         0x08002829   Thumb Code    96  usb_scsi.o(i.SCSI_Write10_Cmd)
+    SPI_WriteData                            0x08002891   Thumb Code    60  oled.o(i.SPI_WriteData)
+    SVC_Handler                              0x080028d1   Thumb Code     2  n32l40x_it.o(i.SVC_Handler)
+    SetEPRxStatus                            0x080028d5   Thumb Code    44  usb_regs.o(i.SetEPRxStatus)
+    SetEPTxStatus                            0x08002905   Thumb Code    44  usb_regs.o(i.SetEPTxStatus)
+    Set_CSW                                  0x080029f1   Thumb Code    50  usb_bot.o(i.Set_CSW)
+    Set_Scsi_Sense_Data                      0x08002a31   Thumb Code     8  usb_scsi.o(i.Set_Scsi_Sense_Data)
+    Set_System                               0x08002a3d   Thumb Code   116  hw_config.o(i.Set_System)
+    Set_USBClock                             0x08002ab9   Thumb Code    50  hw_config.o(i.Set_USBClock)
+    Standard_ClearFeature                    0x08002af5   Thumb Code   252  usb_core.o(i.Standard_ClearFeature)
+    Standard_GetConfiguration                0x08002c05   Thumb Code    32  usb_core.o(i.Standard_GetConfiguration)
+    Standard_GetDescriptorData               0x08002c2d   Thumb Code    26  usb_core.o(i.Standard_GetDescriptorData)
+    Standard_GetInterface                    0x08002c4d   Thumb Code    32  usb_core.o(i.Standard_GetInterface)
+    Standard_GetStatus                       0x08002c75   Thumb Code   172  usb_core.o(i.Standard_GetStatus)
+    Standard_SetConfiguration                0x08002d31   Thumb Code    42  usb_core.o(i.Standard_SetConfiguration)
+    Standard_SetDeviceFeature                0x08002d69   Thumb Code    26  usb_core.o(i.Standard_SetDeviceFeature)
+    Standard_SetEndPointFeature              0x08002d8d   Thumb Code   132  usb_core.o(i.Standard_SetEndPointFeature)
+    Standard_SetInterface                    0x08002e21   Thumb Code    64  usb_core.o(i.Standard_SetInterface)
+    Suspend                                  0x08002e6d   Thumb Code   126  usb_pwr.o(i.Suspend)
+    SysTick_CLKSourceConfig                  0x08002efd   Thumb Code    50  misc.o(i.SysTick_CLKSourceConfig)
+    SysTick_Handler                          0x08002f91   Thumb Code     2  n32l40x_it.o(i.SysTick_Handler)
+    SystemInit                               0x08002f95   Thumb Code   148  system_n32l40x.o(i.SystemInit)
+    System_Reset                             0x0800304d   Thumb Code    28  main.o(i.System_Reset)
+    Transfer_Data_Request                    0x08003071   Thumb Code    42  usb_bot.o(i.Transfer_Data_Request)
+    USBWakeUp_IRQHandler                     0x080030a5   Thumb Code     8  n32l40x_it.o(i.USBWakeUp_IRQHandler)
+    USB_ByteSwap                             0x080030ad   Thumb Code    10  usb_regs.o(i.USB_ByteSwap)
+    USB_ClrDattogRx                          0x080030b9   Thumb Code    36  usb_regs.o(i.USB_ClrDattogRx)
+    USB_ClrDattogTx                          0x080030e1   Thumb Code    36  usb_regs.o(i.USB_ClrDattogTx)
+    USB_ClrStsOut                            0x08003109   Thumb Code    28  usb_regs.o(i.USB_ClrStsOut)
+    USB_Config                               0x08003129   Thumb Code    36  hw_config.o(i.USB_Config)
+    USB_CopyPMAToUserBuf                     0x0800314d   Thumb Code    36  usb_mem.o(i.USB_CopyPMAToUserBuf)
+    USB_CopyUserToPMABuf                     0x08003179   Thumb Code    42  usb_mem.o(i.USB_CopyUserToPMABuf)
+    USB_CorrectTransferLp                    0x080031ad   Thumb Code   408  usb_int.o(i.USB_CorrectTransferLp)
+    USB_GetEpRxAddr                          0x08003361   Thumb Code    22  usb_regs.o(i.USB_GetEpRxAddr)
+    USB_GetEpRxCnt                           0x08003381   Thumb Code    24  usb_regs.o(i.USB_GetEpRxCnt)
+    USB_GetEpRxSts                           0x080033a1   Thumb Code    18  usb_regs.o(i.USB_GetEpRxSts)
+    USB_GetEpTxAddr                          0x080033b9   Thumb Code    20  usb_regs.o(i.USB_GetEpTxAddr)
+    USB_Init                                 0x080033d5   Thumb Code    36  usb_init.o(i.USB_Init)
+    USB_Interrupts_Config                    0x0800340d   Thumb Code    90  hw_config.o(i.USB_Interrupts_Config)
+    USB_Istr                                 0x08003469   Thumb Code   322  usb_istr.o(i.USB_Istr)
+    USB_LP_IRQHandler                        0x080035c5   Thumb Code     4  n32l40x_it.o(i.USB_LP_IRQHandler)
+    USB_ProcessIn0                           0x080035c9   Thumb Code    82  usb_core.o(i.USB_ProcessIn0)
+    USB_ProcessNop                           0x08003629   Thumb Code     2  usb_core.o(i.USB_ProcessNop)
+    USB_ProcessOut0                          0x0800362d   Thumb Code    68  usb_core.o(i.USB_ProcessOut0)
+    USB_ProcessPost0                         0x08003679   Thumb Code    48  usb_core.o(i.USB_ProcessPost0)
+    USB_ProcessSetup0                        0x080036b9   Thumb Code   122  usb_core.o(i.USB_ProcessSetup0)
+    USB_SetBuftab                            0x08003741   Thumb Code    10  usb_regs.o(i.USB_SetBuftab)
+    USB_SetDeviceAddress                     0x08003751   Thumb Code    58  usb_core.o(i.USB_SetDeviceAddress)
+    USB_SetEpRxAddr                          0x08003799   Thumb Code    24  usb_regs.o(i.USB_SetEpRxAddr)
+    USB_SetEpRxCnt                           0x080037b9   Thumb Code    60  usb_regs.o(i.USB_SetEpRxCnt)
+    USB_SetEpRxValid                         0x080037fd   Thumb Code    36  usb_regs.o(i.USB_SetEpRxValid)
+    USB_SetEpTxAddr                          0x08003825   Thumb Code    22  usb_regs.o(i.USB_SetEpTxAddr)
+    USB_SetEpTxCnt                           0x08003845   Thumb Code    20  usb_regs.o(i.USB_SetEpTxCnt)
+    USB_SetEpType                            0x08003861   Thumb Code    24  usb_regs.o(i.USB_SetEpType)
+    USB_SilRead                              0x0800387d   Thumb Code    36  usb_sil.o(i.USB_SilRead)
+    USB_SilWrite                             0x080038a1   Thumb Code    38  usb_sil.o(i.USB_SilWrite)
+    USB_XtallessIni                          0x080038c9   Thumb Code   124  main.o(i.USB_XtallessIni)
+    UsageFault_Handler                       0x08003989   Thumb Code     2  n32l40x_it.o(i.UsageFault_Handler)
+    Write_Memory                             0x0800398d   Thumb Code   192  memory.o(i.Write_Memory)
+    __scatterload_copy                       0x08003a6d   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08003a7b   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08003a7d   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    assert_failed                            0x08003a8b   Thumb Code     2  main.o(i.assert_failed)
+    delayInit                                0x08003a8d   Thumb Code    46  delay.o(i.delayInit)
+    delayMs                                  0x08003ac9   Thumb Code    46  delay.o(i.delayMs)
+    fat16_memory_cmp                         0x08003afd   Thumb Code    28  fat16.o(i.fat16_memory_cmp)
+    fat16_string_length                      0x08003b19   Thumb Code    16  fat16.o(i.fat16_string_length)
+    gpioInit                                 0x08003b29   Thumb Code   142  main.o(i.gpioInit)
+    hex_newobject                            0x08003bc5   Thumb Code     4  hex.o(i.hex_newobject)
+    main                                     0x08003bcd   Thumb Code   538  main.o(i.main)
+    oledClear                                0x08003ea9   Thumb Code    66  oled.o(i.oledClear)
+    oledDrawChar168                          0x08003ef1   Thumb Code   136  oled.o(i.oledDrawChar168)
+    oledDrawChinese1616                      0x08003f81   Thumb Code   154  oled.o(i.oledDrawChinese1616)
+    oledDrawString                           0x08004025   Thumb Code   110  oled.o(i.oledDrawString)
+    oledWriteCommand                         0x08004099   Thumb Code    40  oled.o(i.oledWriteCommand)
+    oledWriteData                            0x080040c5   Thumb Code    40  oled.o(i.oledWriteData)
+    oledWriteData16Bit                       0x080040f1   Thumb Code    46  oled.o(i.oledWriteData16Bit)
+    readFlashManyData                        0x08004125   Thumb Code    30  mass_mal.o(i.readFlashManyData)
+    readFlashOneData                         0x08004143   Thumb Code     4  mass_mal.o(i.readFlashOneData)
+    setDisplayArea                           0x08004149   Thumb Code    84  oled.o(i.setDisplayArea)
+    writeFlashData                           0x080041ad   Thumb Code   110  mass_mal.o(i.writeFlashData)
+    writeFlashNotCheck                       0x0800421b   Thumb Code    50  mass_mal.o(i.writeFlashNotCheck)
+    char168                                  0x08004250   Data         864  oled.o(.constdata)
+    chinese16                                0x080045b0   Data         560  oled.o(.constdata)
+    MASS_DeviceDescriptor                    0x08004829   Data          18  usb_desc.o(.constdata)
+    MASS_ConfigDescriptor                    0x0800483b   Data          32  usb_desc.o(.constdata)
+    MASS_StringLangID                        0x0800485b   Data           4  usb_desc.o(.constdata)
+    MASS_StringVendor                        0x0800485f   Data          38  usb_desc.o(.constdata)
+    MASS_StringProduct                       0x08004885   Data          38  usb_desc.o(.constdata)
+    MASS_StringInterface                     0x080048ab   Data          26  usb_desc.o(.constdata)
+    FAT16_TableSector0                       0x080048c5   Data           4  fat16.o(.constdata)
+    FAT16_BootSector                         0x080048c9   Data          62  fat16.o(.constdata)
+    FAT16_RootDirSector                      0x08004907   Data          47  fat16.o(.constdata)
+    Region$$Table$$Base                      0x080049cc   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x080049ec   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x20000000   Data           4  system_n32l40x.o(.data)
+    count                                    0x20000004   Data           4  main.o(.data)
+    skipCount                                0x20000008   Data           4  main.o(.data)
+    system_info                              0x2000000c   Data           4  main.o(.data)
+    direction                                0x20000010   Data           4  main.o(.data)
+    m_xOffset                                0x20000014   Data           1  oled.o(.data)
+    m_yOffset                                0x20000015   Data           1  oled.o(.data)
+    Data_Mul_MaxPacketSize                   0x2000001a   Data           1  usb_core.o(.data)
+    StatusInfo                               0x2000001c   Data           2  usb_core.o(.data)
+    EPindex                                  0x2000001e   Data           1  usb_init.o(.data)
+    pInformation                             0x20000020   Data           4  usb_init.o(.data)
+    pProperty                                0x20000024   Data           4  usb_init.o(.data)
+    pUser_Standard_Requests                  0x20000028   Data           4  usb_init.o(.data)
+    wInterrupt_Mask                          0x2000002c   Data           2  usb_init.o(.data)
+    SaveRState                               0x2000002e   Data           2  usb_int.o(.data)
+    SaveTState                               0x20000030   Data           2  usb_int.o(.data)
+    EpOutDataPtrTmp                          0x20000034   Data           4  usb_mem.o(.data)
+    EpInDataPtrTmp                           0x20000038   Data           4  usb_mem.o(.data)
+    Bot_State                                0x2000003c   Data           1  usb_bot.o(.data)
+    Data_Len                                 0x2000003e   Data           2  usb_bot.o(.data)
+    SCSI_LBA                                 0x20000040   Data           4  usb_bot.o(.data)
+    SCSI_BlkLen                              0x20000044   Data           4  usb_bot.o(.data)
+    MASS_StringSerial                        0x20000048   Data          26  usb_desc.o(.data)
+    bIntPackSOF                              0x20000064   Data           1  usb_istr.o(.data)
+    wIstr                                    0x20000066   Data           2  usb_istr.o(.data)
+    esof_counter                             0x20000068   Data           4  usb_istr.o(.data)
+    wCNTR                                    0x2000006c   Data           4  usb_istr.o(.data)
+    pEpInt_IN                                0x20000070   Data          28  usb_istr.o(.data)
+    pEpInt_OUT                               0x2000008c   Data          28  usb_istr.o(.data)
+    Device_Table                             0x200000a8   Data           2  usb_prop.o(.data)
+    Device_Descriptor                        0x200000ac   Data           8  usb_prop.o(.data)
+    Config_Descriptor                        0x200000b4   Data           8  usb_prop.o(.data)
+    Device_Property                          0x200000bc   Data          48  usb_prop.o(.data)
+    String_Descriptor                        0x200000ec   Data          40  usb_prop.o(.data)
+    User_Standard_Requests                   0x20000114   Data          36  usb_prop.o(.data)
+    bDeviceState                             0x20000138   Data           4  usb_pwr.o(.data)
+    fSuspendEnabled                          0x2000013c   Data           1  usb_pwr.o(.data)
+    ResumeS                                  0x20000140   Data           2  usb_pwr.o(.data)
+    remotewakeupon                           0x20000144   Data           4  usb_pwr.o(.data)
+    Max_Lun                                  0x20000148   Data           4  mass_mal.o(.data)
+    Jump_To_Application                      0x2000014c   Data           4  mass_mal.o(.data)
+    JumpAddress                              0x20000150   Data           4  mass_mal.o(.data)
+    Mass_Memory_Size                         0x20000154   Data           8  mass_mal.o(.data)
+    Mass_Block_Size                          0x2000015c   Data           8  mass_mal.o(.data)
+    Mass_Block_Count                         0x20000164   Data           8  mass_mal.o(.data)
+    TransferState                            0x2000016c   Data           1  memory.o(.data)
+    Block_Read_count                         0x20000170   Data           4  memory.o(.data)
+    Counter                                  0x20000174   Data           4  memory.o(.data)
+    Block_offset                             0x20000188   Data           4  memory.o(.data)
+    Idx                                      0x2000018c   Data           4  memory.o(.data)
+    Page00_Inquiry_Data                      0x20000190   Data           5  scsi_data.o(.data)
+    Standard_Inquiry_Data                    0x20000195   Data          36  scsi_data.o(.data)
+    Standard_Inquiry_Data2                   0x200001b9   Data          36  scsi_data.o(.data)
+    Mode_Sense6_data                         0x200001dd   Data           4  scsi_data.o(.data)
+    Mode_Sense10_data                        0x200001e1   Data           8  scsi_data.o(.data)
+    Scsi_Sense_Data                          0x200001e9   Data          18  scsi_data.o(.data)
+    ReadCapacity10_Data                      0x200001fb   Data           8  scsi_data.o(.data)
+    ReadFormatCapacity_Data                  0x20000203   Data          12  scsi_data.o(.data)
+    dataFlag                                 0x20000210   Data           1  fat16.o(.data)
+    FAT16_ReadyFileName                      0x20000224   Data          11  fat16.o(.data)
+    screenArgument                           0x20000230   Data          14  oled.o(.bss)
+    Device_Info                              0x20000240   Data          28  usb_init.o(.bss)
+    Bulk_Data_Buff                           0x2000025c   Data          64  usb_bot.o(.bss)
+    CBW                                      0x2000029c   Data          32  usb_bot.o(.bss)
+    CSW                                      0x200002bc   Data          16  usb_bot.o(.bss)
+    EP                                       0x200002cc   Data          32  usb_pwr.o(.bss)
+    Data_Buffer                              0x200002ec   Data        2048  memory.o(.bss)
+    FileAttr                                 0x20000aec   Data          32  fat16.o(.bss)
+    __initial_sp                             0x200020e8   Data           0  startup_n32l40x.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000149
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00004c1c, Max: 0x00020000, ABSOLUTE, COMPRESSED[0x00004ab0])
+
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x000049ec, Max: 0x00020000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x08000000   0x00000148   Data   RO            3    RESET               startup_n32l40x.o
+    0x08000148   0x08000148   0x00000000   Code   RO         3151  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000148   0x08000148   0x00000004   Code   RO         3164    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x0800014c   0x0800014c   0x00000004   Code   RO         3167    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000150   0x08000150   0x00000000   Code   RO         3169    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000150   0x08000150   0x00000000   Code   RO         3171    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000150   0x08000150   0x00000008   Code   RO         3172    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000158   0x08000158   0x00000004   Code   RO         3179    .ARM.Collect$$$$0000000E  mc_w.l(entry12b.o)
+    0x0800015c   0x0800015c   0x00000000   Code   RO         3174    .ARM.Collect$$$$0000000F  mc_w.l(entry10a.o)
+    0x0800015c   0x0800015c   0x00000000   Code   RO         3176    .ARM.Collect$$$$00000011  mc_w.l(entry11a.o)
+    0x0800015c   0x0800015c   0x00000004   Code   RO         3165    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x08000160   0x08000160   0x00000024   Code   RO            4    .text               startup_n32l40x.o
+    0x08000184   0x08000184   0x00000024   Code   RO         3154    .text               mc_w.l(memcpya.o)
+    0x080001a8   0x080001a8   0x00000024   Code   RO         3156    .text               mc_w.l(memseta.o)
+    0x080001cc   0x080001cc   0x0000000e   Code   RO         3158    .text               mc_w.l(strlen.o)
+    0x080001da   0x080001da   0x0000001a   Code   RO         3160    .text               mc_w.l(memcmp.o)
+    0x080001f4   0x080001f4   0x00000024   Code   RO         3180    .text               mc_w.l(init.o)
+    0x08000218   0x08000218   0x00000056   Code   RO         3190    .text               mc_w.l(__dczerorl2.o)
+    0x0800026e   0x0800026e   0x00000002   PAD
+    0x08000270   0x08000270   0x00000038   Code   RO         1305    i.BL_Init           main.o
+    0x080002a8   0x080002a8   0x00000040   Code   RO         2457    i.Bot_Abort         usb_bot.o
+    0x080002e8   0x080002e8   0x00000002   Code   RO           13    i.BusFault_Handler  n32l40x_it.o
+    0x080002ea   0x080002ea   0x00000002   PAD
+    0x080002ec   0x080002ec   0x00000254   Code   RO         2458    i.CBW_Decode        usb_bot.o
+    0x08000540   0x08000540   0x00000060   Code   RO          216    i.ConfigMRVoltage1V  system_n32l40x.o
+    0x080005a0   0x080005a0   0x000000b4   Code   RO         1698    i.DataStageIn       usb_core.o
+    0x08000654   0x08000654   0x000000a0   Code   RO         1699    i.DataStageOut      usb_core.o
+    0x080006f4   0x080006f4   0x000001b8   Code   RO         1700    i.Data_Setup0       usb_core.o
+    0x080008ac   0x080008ac   0x00000002   Code   RO           15    i.DebugMon_Handler  n32l40x_it.o
+    0x080008ae   0x080008ae   0x00000004   Code   RO         2380    i.EP1_IN_Callback   hw_config.o
+    0x080008b2   0x080008b2   0x00000004   Code   RO         2381    i.EP2_OUT_Callback  hw_config.o
+    0x080008b6   0x080008b6   0x00000002   PAD
+    0x080008b8   0x080008b8   0x00000074   Code   RO          319    i.EXTI_ClrITPendBit  n32l40x_exti.o
+    0x0800092c   0x0800092c   0x000001bc   Code   RO          324    i.EXTI_InitPeripheral  n32l40x_exti.o
+    0x08000ae8   0x08000ae8   0x000000fc   Code   RO         1306    i.EventDispatch     main.o
+    0x08000be4   0x08000be4   0x000000c4   Code   RO         3028    i.FATReadLBA        fat16.o
+    0x08000ca8   0x08000ca8   0x00000038   Code   RO         3029    i.FATSetStatusFileName  fat16.o
+    0x08000ce0   0x08000ce0   0x0000003c   Code   RO         3030    i.FATWriteLBA       fat16.o
+    0x08000d1c   0x08000d1c   0x000001e8   Code   RO         3031    i.FAT_DataSectorWriteRequest  fat16.o
+    0x08000f04   0x08000f04   0x00000044   Code   RO         3032    i.FAT_RootDirWriteRequest  fat16.o
+    0x08000f48   0x08000f48   0x00000084   Code   RO          391    i.FLASH_ClearFlag   n32l40x_flash.o
+    0x08000fcc   0x08000fcc   0x00000048   Code   RO          392    i.FLASH_ClockInit   n32l40x_flash.o
+    0x08001014   0x08001014   0x000000b8   Code   RO          398    i.FLASH_EraseOnePage  n32l40x_flash.o
+    0x080010cc   0x080010cc   0x0000003c   Code   RO          407    i.FLASH_GetSTS      n32l40x_flash.o
+    0x08001108   0x08001108   0x00000010   Code   RO          411    i.FLASH_Lock        n32l40x_flash.o
+    0x08001118   0x08001118   0x000000bc   Code   RO          416    i.FLASH_ProgramWord  n32l40x_flash.o
+    0x080011d4   0x080011d4   0x00000018   Code   RO          421    i.FLASH_Unlock      n32l40x_flash.o
+    0x080011ec   0x080011ec   0x00000020   Code   RO          422    i.FLASH_WaitForLastOpt  n32l40x_flash.o
+    0x0800120c   0x0800120c   0x000003e4   Code   RO          622    i.GPIO_InitPeripheral  n32l40x_gpio.o
+    0x080015f0   0x080015f0   0x00000114   Code   RO          625    i.GPIO_ReadInputDataBit  n32l40x_gpio.o
+    0x08001704   0x08001704   0x000000b8   Code   RO          628    i.GPIO_ResetBits    n32l40x_gpio.o
+    0x080017bc   0x080017bc   0x000000b8   Code   RO          629    i.GPIO_SetBits      n32l40x_gpio.o
+    0x08001874   0x08001874   0x0000001c   Code   RO         2588    i.Get_Max_Lun       usb_prop.o
+    0x08001890   0x08001890   0x00000002   Code   RO           16    i.HardFault_Handler  n32l40x_it.o
+    0x08001892   0x08001892   0x00000002   PAD
+    0x08001894   0x08001894   0x00000028   Code   RO         2876    i.Jump_To_App       mass_mal.o
+    0x080018bc   0x080018bc   0x00000006   Code   RO         2382    i.MAL_Config        hw_config.o
+    0x080018c2   0x080018c2   0x00000002   PAD
+    0x080018c4   0x080018c4   0x00000028   Code   RO         2877    i.MAL_GetStatus     mass_mal.o
+    0x080018ec   0x080018ec   0x0000000a   Code   RO         2878    i.MAL_Init          mass_mal.o
+    0x080018f6   0x080018f6   0x00000002   PAD
+    0x080018f8   0x080018f8   0x00000034   Code   RO         2879    i.MAL_Read          mass_mal.o
+    0x0800192c   0x0800192c   0x0000001e   Code   RO         2880    i.MAL_Write         mass_mal.o
+    0x0800194a   0x0800194a   0x00000002   PAD
+    0x0800194c   0x0800194c   0x00000040   Code   RO         2589    i.MASS_Data_Setup   usb_prop.o
+    0x0800198c   0x0800198c   0x0000000c   Code   RO         2590    i.MASS_GetConfigDescriptor  usb_prop.o
+    0x08001998   0x08001998   0x0000000c   Code   RO         2591    i.MASS_GetDeviceDescriptor  usb_prop.o
+    0x080019a4   0x080019a4   0x00000020   Code   RO         2592    i.MASS_GetStringDescriptor  usb_prop.o
+    0x080019c4   0x080019c4   0x00000012   Code   RO         2593    i.MASS_Get_Interface_Setting  usb_prop.o
+    0x080019d6   0x080019d6   0x00000002   PAD
+    0x080019d8   0x080019d8   0x00000050   Code   RO         2594    i.MASS_NoData_Setup  usb_prop.o
+    0x08001a28   0x08001a28   0x000000d4   Code   RO         2595    i.MASS_Reset        usb_prop.o
+    0x08001afc   0x08001afc   0x00000002   Code   RO         2596    i.MASS_Status_In    usb_prop.o
+    0x08001afe   0x08001afe   0x00000002   Code   RO         2597    i.MASS_Status_Out   usb_prop.o
+    0x08001b00   0x08001b00   0x00000038   Code   RO         2598    i.MASS_init         usb_prop.o
+    0x08001b38   0x08001b38   0x0000001c   Code   RO         2599    i.Mass_Storage_ClearFeature  usb_prop.o
+    0x08001b54   0x08001b54   0x00000074   Code   RO         2459    i.Mass_Storage_In   usb_bot.o
+    0x08001bc8   0x08001bc8   0x00000078   Code   RO         2460    i.Mass_Storage_Out  usb_bot.o
+    0x08001c40   0x08001c40   0x00000034   Code   RO         2600    i.Mass_Storage_SetConfiguration  usb_prop.o
+    0x08001c74   0x08001c74   0x0000000c   Code   RO         2601    i.Mass_Storage_SetDeviceAddress  usb_prop.o
+    0x08001c80   0x08001c80   0x00000002   Code   RO           17    i.MemManage_Handler  n32l40x_it.o
+    0x08001c82   0x08001c82   0x00000002   Code   RO           18    i.NMI_Handler       n32l40x_it.o
+    0x08001c84   0x08001c84   0x00000114   Code   RO          270    i.NVIC_Init         misc.o
+    0x08001d98   0x08001d98   0x000000a0   Code   RO          271    i.NVIC_PriorityGroupConfig  misc.o
+    0x08001e38   0x08001e38   0x000000e0   Code   RO         1701    i.NoData_Setup0     usb_core.o
+    0x08001f18   0x08001f18   0x00000024   Code   RO         2705    i.PowerOn           usb_pwr.o
+    0x08001f3c   0x08001f3c   0x000001fc   Code   RO          771    i.RCC_ConfigPll     n32l40x_rcc.o
+    0x08002138   0x08002138   0x0000008c   Code   RO          781    i.RCC_ConfigUsbClk  n32l40x_rcc.o
+    0x080021c4   0x080021c4   0x00000054   Code   RO          782    i.RCC_DeInit        n32l40x_rcc.o
+    0x08002218   0x08002218   0x000000c0   Code   RO          785    i.RCC_EnableAPB1PeriphClk  n32l40x_rcc.o
+    0x080022d8   0x080022d8   0x000000c0   Code   RO          787    i.RCC_EnableAPB2PeriphClk  n32l40x_rcc.o
+    0x08002398   0x08002398   0x000000b8   Code   RO         2962    i.Read_Memory       memory.o
+    0x08002450   0x08002450   0x00000098   Code   RO         2706    i.Resume            usb_pwr.o
+    0x080024e8   0x080024e8   0x00000018   Code   RO         2707    i.Resume_Init       usb_pwr.o
+    0x08002500   0x08002500   0x00000080   Code   RO         2761    i.SCSI_Address_Management  usb_scsi.o
+    0x08002580   0x08002580   0x00000030   Code   RO         2762    i.SCSI_Format_Cmd   usb_scsi.o
+    0x080025b0   0x080025b0   0x00000034   Code   RO         2763    i.SCSI_Inquiry_Cmd  usb_scsi.o
+    0x080025e4   0x080025e4   0x00000040   Code   RO         2764    i.SCSI_Invalid_Cmd  usb_scsi.o
+    0x08002624   0x08002624   0x0000000c   Code   RO         2765    i.SCSI_ModeSense10_Cmd  usb_scsi.o
+    0x08002630   0x08002630   0x0000000c   Code   RO         2766    i.SCSI_ModeSense6_Cmd  usb_scsi.o
+    0x0800263c   0x0800263c   0x00000078   Code   RO         2767    i.SCSI_Read10_Cmd   usb_scsi.o
+    0x080026b4   0x080026b4   0x00000074   Code   RO         2768    i.SCSI_ReadCapacity10_Cmd  usb_scsi.o
+    0x08002728   0x08002728   0x0000006c   Code   RO         2769    i.SCSI_ReadFormatCapacity_Cmd  usb_scsi.o
+    0x08002794   0x08002794   0x00000018   Code   RO         2770    i.SCSI_RequestSense_Cmd  usb_scsi.o
+    0x080027ac   0x080027ac   0x00000008   Code   RO         2771    i.SCSI_Start_Stop_Unit_Cmd  usb_scsi.o
+    0x080027b4   0x080027b4   0x00000038   Code   RO         2772    i.SCSI_TestUnitReady_Cmd  usb_scsi.o
+    0x080027ec   0x080027ec   0x0000003c   Code   RO         2774    i.SCSI_Verify10_Cmd  usb_scsi.o
+    0x08002828   0x08002828   0x00000068   Code   RO         2775    i.SCSI_Write10_Cmd  usb_scsi.o
+    0x08002890   0x08002890   0x00000040   Code   RO         1511    i.SPI_WriteData     oled.o
+    0x080028d0   0x080028d0   0x00000002   Code   RO           19    i.SVC_Handler       n32l40x_it.o
+    0x080028d2   0x080028d2   0x00000002   PAD
+    0x080028d4   0x080028d4   0x00000030   Code   RO         1973    i.SetEPRxStatus     usb_regs.o
+    0x08002904   0x08002904   0x00000030   Code   RO         1974    i.SetEPTxStatus     usb_regs.o
+    0x08002934   0x08002934   0x000000bc   Code   RO          218    i.SetSysClock       system_n32l40x.o
+    0x080029f0   0x080029f0   0x00000040   Code   RO         2461    i.Set_CSW           usb_bot.o
+    0x08002a30   0x08002a30   0x0000000c   Code   RO         2776    i.Set_Scsi_Sense_Data  usb_scsi.o
+    0x08002a3c   0x08002a3c   0x0000007c   Code   RO         2383    i.Set_System        hw_config.o
+    0x08002ab8   0x08002ab8   0x0000003c   Code   RO         2384    i.Set_USBClock      hw_config.o
+    0x08002af4   0x08002af4   0x00000110   Code   RO         1702    i.Standard_ClearFeature  usb_core.o
+    0x08002c04   0x08002c04   0x00000028   Code   RO         1703    i.Standard_GetConfiguration  usb_core.o
+    0x08002c2c   0x08002c2c   0x00000020   Code   RO         1704    i.Standard_GetDescriptorData  usb_core.o
+    0x08002c4c   0x08002c4c   0x00000028   Code   RO         1705    i.Standard_GetInterface  usb_core.o
+    0x08002c74   0x08002c74   0x000000bc   Code   RO         1706    i.Standard_GetStatus  usb_core.o
+    0x08002d30   0x08002d30   0x00000038   Code   RO         1707    i.Standard_SetConfiguration  usb_core.o
+    0x08002d68   0x08002d68   0x00000024   Code   RO         1708    i.Standard_SetDeviceFeature  usb_core.o
+    0x08002d8c   0x08002d8c   0x00000094   Code   RO         1709    i.Standard_SetEndPointFeature  usb_core.o
+    0x08002e20   0x08002e20   0x0000004c   Code   RO         1710    i.Standard_SetInterface  usb_core.o
+    0x08002e6c   0x08002e6c   0x00000090   Code   RO         2708    i.Suspend           usb_pwr.o
+    0x08002efc   0x08002efc   0x00000094   Code   RO          274    i.SysTick_CLKSourceConfig  misc.o
+    0x08002f90   0x08002f90   0x00000002   Code   RO           20    i.SysTick_Handler   n32l40x_it.o
+    0x08002f92   0x08002f92   0x00000002   PAD
+    0x08002f94   0x08002f94   0x000000b8   Code   RO          220    i.SystemInit        system_n32l40x.o
+    0x0800304c   0x0800304c   0x00000024   Code   RO         1307    i.System_Reset      main.o
+    0x08003070   0x08003070   0x00000034   Code   RO         2462    i.Transfer_Data_Request  usb_bot.o
+    0x080030a4   0x080030a4   0x00000008   Code   RO           21    i.USBWakeUp_IRQHandler  n32l40x_it.o
+    0x080030ac   0x080030ac   0x0000000a   Code   RO         1975    i.USB_ByteSwap      usb_regs.o
+    0x080030b6   0x080030b6   0x00000002   PAD
+    0x080030b8   0x080030b8   0x00000028   Code   RO         1976    i.USB_ClrDattogRx   usb_regs.o
+    0x080030e0   0x080030e0   0x00000028   Code   RO         1977    i.USB_ClrDattogTx   usb_regs.o
+    0x08003108   0x08003108   0x00000020   Code   RO         1982    i.USB_ClrStsOut     usb_regs.o
+    0x08003128   0x08003128   0x00000024   Code   RO         2385    i.USB_Config        hw_config.o
+    0x0800314c   0x0800314c   0x0000002c   Code   RO         1939    i.USB_CopyPMAToUserBuf  usb_mem.o
+    0x08003178   0x08003178   0x00000034   Code   RO         1940    i.USB_CopyUserToPMABuf  usb_mem.o
+    0x080031ac   0x080031ac   0x000001b4   Code   RO         1898    i.USB_CorrectTransferLp  usb_int.o
+    0x08003360   0x08003360   0x00000020   Code   RO         1995    i.USB_GetEpRxAddr   usb_regs.o
+    0x08003380   0x08003380   0x00000020   Code   RO         1996    i.USB_GetEpRxCnt    usb_regs.o
+    0x080033a0   0x080033a0   0x00000018   Code   RO         1997    i.USB_GetEpRxSts    usb_regs.o
+    0x080033b8   0x080033b8   0x0000001c   Code   RO         1998    i.USB_GetEpTxAddr   usb_regs.o
+    0x080033d4   0x080033d4   0x00000038   Code   RO         1859    i.USB_Init          usb_init.o
+    0x0800340c   0x0800340c   0x0000005a   Code   RO         2386    i.USB_Interrupts_Config  hw_config.o
+    0x08003466   0x08003466   0x00000002   PAD
+    0x08003468   0x08003468   0x0000015c   Code   RO         2553    i.USB_Istr          usb_istr.o
+    0x080035c4   0x080035c4   0x00000004   Code   RO           22    i.USB_LP_IRQHandler  n32l40x_it.o
+    0x080035c8   0x080035c8   0x00000060   Code   RO         1711    i.USB_ProcessIn0    usb_core.o
+    0x08003628   0x08003628   0x00000002   Code   RO         1712    i.USB_ProcessNop    usb_core.o
+    0x0800362a   0x0800362a   0x00000002   PAD
+    0x0800362c   0x0800362c   0x0000004c   Code   RO         1713    i.USB_ProcessOut0   usb_core.o
+    0x08003678   0x08003678   0x00000040   Code   RO         1714    i.USB_ProcessPost0  usb_core.o
+    0x080036b8   0x080036b8   0x00000088   Code   RO         1715    i.USB_ProcessSetup0  usb_core.o
+    0x08003740   0x08003740   0x00000010   Code   RO         2007    i.USB_SetBuftab     usb_regs.o
+    0x08003750   0x08003750   0x00000048   Code   RO         1716    i.USB_SetDeviceAddress  usb_core.o
+    0x08003798   0x08003798   0x00000020   Code   RO         2021    i.USB_SetEpRxAddr   usb_regs.o
+    0x080037b8   0x080037b8   0x00000044   Code   RO         2022    i.USB_SetEpRxCnt    usb_regs.o
+    0x080037fc   0x080037fc   0x00000028   Code   RO         2023    i.USB_SetEpRxValid  usb_regs.o
+    0x08003824   0x08003824   0x00000020   Code   RO         2024    i.USB_SetEpTxAddr   usb_regs.o
+    0x08003844   0x08003844   0x0000001c   Code   RO         2025    i.USB_SetEpTxCnt    usb_regs.o
+    0x08003860   0x08003860   0x0000001c   Code   RO         2027    i.USB_SetEpType     usb_regs.o
+    0x0800387c   0x0800387c   0x00000024   Code   RO         2345    i.USB_SilRead       usb_sil.o
+    0x080038a0   0x080038a0   0x00000026   Code   RO         2346    i.USB_SilWrite      usb_sil.o
+    0x080038c6   0x080038c6   0x00000002   PAD
+    0x080038c8   0x080038c8   0x000000c0   Code   RO         1308    i.USB_XtallessIni   main.o
+    0x08003988   0x08003988   0x00000002   Code   RO           23    i.UsageFault_Handler  n32l40x_it.o
+    0x0800398a   0x0800398a   0x00000002   PAD
+    0x0800398c   0x0800398c   0x000000e0   Code   RO         2963    i.Write_Memory      memory.o
+    0x08003a6c   0x08003a6c   0x0000000e   Code   RO         3184    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08003a7a   0x08003a7a   0x00000002   Code   RO         3185    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08003a7c   0x08003a7c   0x0000000e   Code   RO         3186    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08003a8a   0x08003a8a   0x00000002   Code   RO         1309    i.assert_failed     main.o
+    0x08003a8c   0x08003a8c   0x0000003c   Code   RO         1660    i.delayInit         delay.o
+    0x08003ac8   0x08003ac8   0x00000034   Code   RO         1661    i.delayMs           delay.o
+    0x08003afc   0x08003afc   0x0000001c   Code   RO         3033    i.fat16_memory_cmp  fat16.o
+    0x08003b18   0x08003b18   0x00000010   Code   RO         3034    i.fat16_string_length  fat16.o
+    0x08003b28   0x08003b28   0x0000009c   Code   RO         1310    i.gpioInit          main.o
+    0x08003bc4   0x08003bc4   0x00000008   Code   RO         3107    i.hex_newobject     hex.o
+    0x08003bcc   0x08003bcc   0x000002dc   Code   RO         1311    i.main              main.o
+    0x08003ea8   0x08003ea8   0x00000048   Code   RO         1513    i.oledClear         oled.o
+    0x08003ef0   0x08003ef0   0x00000090   Code   RO         1514    i.oledDrawChar168   oled.o
+    0x08003f80   0x08003f80   0x000000a4   Code   RO         1515    i.oledDrawChinese1616  oled.o
+    0x08004024   0x08004024   0x00000074   Code   RO         1516    i.oledDrawString    oled.o
+    0x08004098   0x08004098   0x0000002c   Code   RO         1520    i.oledWriteCommand  oled.o
+    0x080040c4   0x080040c4   0x0000002c   Code   RO         1521    i.oledWriteData     oled.o
+    0x080040f0   0x080040f0   0x00000034   Code   RO         1522    i.oledWriteData16Bit  oled.o
+    0x08004124   0x08004124   0x0000001e   Code   RO         2881    i.readFlashManyData  mass_mal.o
+    0x08004142   0x08004142   0x00000004   Code   RO         2882    i.readFlashOneData  mass_mal.o
+    0x08004146   0x08004146   0x00000002   PAD
+    0x08004148   0x08004148   0x00000064   Code   RO         1523    i.setDisplayArea    oled.o
+    0x080041ac   0x080041ac   0x0000006e   Code   RO         2883    i.writeFlashData    mass_mal.o
+    0x0800421a   0x0800421a   0x00000032   Code   RO         2884    i.writeFlashNotCheck  mass_mal.o
+    0x0800424c   0x0800424c   0x00000004   Data   RO         1312    .constdata          main.o
+    0x08004250   0x08004250   0x000005d9   Data   RO         1525    .constdata          oled.o
+    0x08004829   0x08004829   0x00000012   Data   RO         2523    .constdata          usb_desc.o
+    0x0800483b   0x0800483b   0x00000020   Data   RO         2524    .constdata          usb_desc.o
+    0x0800485b   0x0800485b   0x00000004   Data   RO         2525    .constdata          usb_desc.o
+    0x0800485f   0x0800485f   0x00000026   Data   RO         2526    .constdata          usb_desc.o
+    0x08004885   0x08004885   0x00000026   Data   RO         2527    .constdata          usb_desc.o
+    0x080048ab   0x080048ab   0x0000001a   Data   RO         2528    .constdata          usb_desc.o
+    0x080048c5   0x080048c5   0x00000071   Data   RO         3036    .constdata          fat16.o
+    0x08004936   0x08004936   0x00000002   PAD
+    0x08004938   0x08004938   0x00000094   Data   RO          275    .conststring        misc.o
+    0x080049cc   0x080049cc   0x00000020   Data   RO         3182    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x080049ec, Size: 0x000020e8, Max: 0x00006000, ABSOLUTE, COMPRESSED[0x000000c4])
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   COMPRESSED   0x00000004   Data   RW          222    .data               system_n32l40x.o
+    0x20000004   COMPRESSED   0x00000010   Data   RW         1313    .data               main.o
+    0x20000014   COMPRESSED   0x00000002   Data   RW         1526    .data               oled.o
+    0x20000016   COMPRESSED   0x00000004   Data   RW         1663    .data               delay.o
+    0x2000001a   COMPRESSED   0x00000004   Data   RW         1717    .data               usb_core.o
+    0x2000001e   COMPRESSED   0x00000001   Data   RW         1861    .data               usb_init.o
+    0x2000001f   COMPRESSED   0x00000001   PAD
+    0x20000020   COMPRESSED   0x0000000c   Data   RW         1862    .data               usb_init.o
+    0x2000002c   COMPRESSED   0x00000002   Data   RW         1864    .data               usb_init.o
+    0x2000002e   COMPRESSED   0x00000004   Data   RW         1899    .data               usb_int.o
+    0x20000032   COMPRESSED   0x00000002   PAD
+    0x20000034   COMPRESSED   0x00000008   Data   RW         1941    .data               usb_mem.o
+    0x2000003c   COMPRESSED   0x0000000c   Data   RW         2464    .data               usb_bot.o
+    0x20000048   COMPRESSED   0x0000001a   Data   RW         2529    .data               usb_desc.o
+    0x20000062   COMPRESSED   0x00000002   PAD
+    0x20000064   COMPRESSED   0x0000000c   Data   RW         2554    .data               usb_istr.o
+    0x20000070   COMPRESSED   0x0000001c   Data   RW         2555    .data               usb_istr.o
+    0x2000008c   COMPRESSED   0x0000001c   Data   RW         2556    .data               usb_istr.o
+    0x200000a8   COMPRESSED   0x00000002   Data   RW         2602    .data               usb_prop.o
+    0x200000aa   COMPRESSED   0x00000002   PAD
+    0x200000ac   COMPRESSED   0x00000068   Data   RW         2603    .data               usb_prop.o
+    0x20000114   COMPRESSED   0x00000024   Data   RW         2604    .data               usb_prop.o
+    0x20000138   COMPRESSED   0x00000004   Data   RW         2710    .data               usb_pwr.o
+    0x2000013c   COMPRESSED   0x00000001   Data   RW         2711    .data               usb_pwr.o
+    0x2000013d   COMPRESSED   0x00000003   PAD
+    0x20000140   COMPRESSED   0x00000008   Data   RW         2712    .data               usb_pwr.o
+    0x20000148   COMPRESSED   0x00000004   Data   RW         2885    .data               mass_mal.o
+    0x2000014c   COMPRESSED   0x00000020   Data   RW         2886    .data               mass_mal.o
+    0x2000016c   COMPRESSED   0x00000024   Data   RW         2965    .data               memory.o
+    0x20000190   COMPRESSED   0x00000005   Data   RW         2997    .data               scsi_data.o
+    0x20000195   COMPRESSED   0x00000024   Data   RW         2998    .data               scsi_data.o
+    0x200001b9   COMPRESSED   0x00000024   Data   RW         2999    .data               scsi_data.o
+    0x200001dd   COMPRESSED   0x00000004   Data   RW         3000    .data               scsi_data.o
+    0x200001e1   COMPRESSED   0x00000008   Data   RW         3001    .data               scsi_data.o
+    0x200001e9   COMPRESSED   0x00000012   Data   RW         3002    .data               scsi_data.o
+    0x200001fb   COMPRESSED   0x00000008   Data   RW         3003    .data               scsi_data.o
+    0x20000203   COMPRESSED   0x0000000c   Data   RW         3004    .data               scsi_data.o
+    0x2000020f   COMPRESSED   0x00000001   PAD
+    0x20000210   COMPRESSED   0x0000001f   Data   RW         3037    .data               fat16.o
+    0x2000022f   COMPRESSED   0x00000001   PAD
+    0x20000230        -       0x0000000e   Zero   RW         1524    .bss                oled.o
+    0x2000023e   COMPRESSED   0x00000002   PAD
+    0x20000240        -       0x0000001c   Zero   RW         1860    .bss                usb_init.o
+    0x2000025c        -       0x00000070   Zero   RW         2463    .bss                usb_bot.o
+    0x200002cc        -       0x00000020   Zero   RW         2709    .bss                usb_pwr.o
+    0x200002ec        -       0x00000800   Zero   RW         2964    .bss                memory.o
+    0x20000aec        -       0x00000020   Zero   RW         3035    .bss                fat16.o
+    0x20000b0c        -       0x000000d6   Zero   RW         3109    .bss                hex.o
+    0x20000be2   COMPRESSED   0x00000006   PAD
+    0x20000be8        -       0x00001500   Zero   RW            1    STACK               startup_n32l40x.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       112         20          0          4          0       1358   delay.o
+       912         74        113         31         32       7559   fat16.o
+         8          4          0          0        214       1940   hex.o
+       324         18          0          0          0       5055   hw_config.o
+      1426        358          4         16          0     282527   main.o
+       366         18          0         36          0      12537   mass_mal.o
+       408         52          0         36       2048       2958   memory.o
+       584        330        148          0          0       2717   misc.o
+       560        340          0          0          0       2022   n32l40x_exti.o
+       708        324          0          0          0       7735   n32l40x_flash.o
+      1640        778          0          0          0       4850   n32l40x_gpio.o
+        28          0          0          0          0     266240   n32l40x_it.o
+      1116        582          0          0          0       3996   n32l40x_rcc.o
+       800         64       1497          2         14       9401   oled.o
+         0          0          0        127          0       1098   scsi_data.o
+        36          8        328          0       5376        944   startup_n32l40x.o
+       468         68          0          4          0       3539   system_n32l40x.o
+      1012         70          0         12        112       6287   usb_bot.o
+      2338        278          0          4          0      20046   usb_core.o
+         0          0        156         26          0       1004   usb_desc.o
+        56         20          0         15         28       4346   usb_init.o
+       436         28          0          4          0       2027   usb_int.o
+       348         26          0         68          0       1859   usb_istr.o
+        96         18          0          8          0       2527   usb_mem.o
+       610        136          0        142          0      12290   usb_prop.o
+       356         46          0         13         32       4224   usb_pwr.o
+       578        100          0          0          0      11386   usb_regs.o
+       924        124          0          0          0      10807   usb_scsi.o
+        74          0          0          0          0       1881   usb_sil.o
+
+    ----------------------------------------------------------------------
+     16354       3884       2280        560       7864     695160   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        30          0          2         12          8          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+        86          0          0          0          0          0   __dczerorl2.o
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         4          0          0          0          0          0   entry12b.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+        26          0          0          0          0         80   memcmp.o
+        36          0          0          0          0         68   memcpya.o
+        36          0          0          0          0        108   memseta.o
+        14          0          0          0          0         68   strlen.o
+
+    ----------------------------------------------------------------------
+       290         16          0          0          0        392   Library Totals
+         2          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       288         16          0          0          0        392   mc_w.l
+
+    ----------------------------------------------------------------------
+       290         16          0          0          0        392   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     16644       3900       2280        560       7864     680232   Grand Totals
+     16644       3900       2280        196       7864     680232   ELF Image Totals (compressed)
+     16644       3900       2280        196          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                18924 (  18.48kB)
+    Total RW  Size (RW Data + ZI Data)              8424 (   8.23kB)
+    Total ROM Size (Code + RO Data + RW Data)      19120 (  18.67kB)
+
+==============================================================================
+
